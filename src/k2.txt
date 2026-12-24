@@ -1,0 +1,198 @@
+# evren
+! 1 Güneş sistemindeki en büyük gezegen hangisidir? | Jüpiter | Satürn | Neptün | Dünya
+! 2 Suyun kimyasal formülü H₂O'dur. Sofra tuzununki hangisidir? | NaCl | KCl | CaCO₃ | NaOH
+! 3 Işığın boşluktaki hızı yaklaşık kaç km/saniyedir? | 300.000 | 30.000 | 3.000.000 | 150.000
+! 4 Bir kapalı sistemde düzensizliğin azalmayacağını söyleyen yasa hangisidir? | Termodinamiğin ikinci yasası | Newton'ın üçüncü yasası | Ohm yasası | Hubble yasası
+! 5 Bir parçacığın konumu ile momentumunun aynı anda kesin bilinemeyeceğini kim ortaya koydu? | Heisenberg | Bohr | Rutherford | Maxwell
+@1 Gökyüzündeki adresimiz
+Güneş bir yıldızdır; çevresinde sekiz gezegen döner. Sırayla Merkür, Venüs, Dünya ve Mars kayaçtır; Jüpiter ile Satürn gaz, Uranüs ile Neptün buz devidir. En sıcak gezegen Güneş'e en yakın olan Merkür değil, kalın karbondioksit örtüsü ısıyı tutan Venüs'tür. Plüton 2006'da cüce gezegen sayıldı. Güneş, Samanyolu'ndaki yüz milyarlarca yıldızdan yalnızca biridir. Işığının bize gelmesi yaklaşık 8 dakika sürer; yani Güneş'i hep 8 dakika önceki haliyle görürüz.
+> Venüs en sıcak, Jüpiter en büyük; Güneş ışığı 8 dakikada gelir.
+? En sıcak gezegen hangisidir? | Venüs | Merkür | Mars | Jüpiter | Yoğun atmosferindeki sera etkisi yüzeyi yaklaşık 460 dereceye çıkarır.
+? Güneş ışığı Dünya'ya yaklaşık ne kadar sürede ulaşır? | 8 dakika | 8 saniye | 8 saat | 1 gün | Arada yaklaşık 150 milyon kilometre vardır.
+? Plüton 2006'da hangi sınıfa alındı? | Cüce gezegen | Kuyruklu yıldız | Uydu | Göktaşı | Yörüngesinin çevresini temizleyemediği için gezegen sayılmıyor.
+@1 Maddenin yapı taşları
+Her şey atomlardan oluşur. Atomun merkezindeki çekirdekte artı yüklü protonlar ve yüksüz nötronlar, çevresinde eksi yüklü elektronlar vardır. Bir elementi o element yapan proton sayısıdır: 1 proton hidrojen, 6 proton karbon, 79 proton altındır. Atomlar elektronlarını paylaşarak ya da vererek bileşik kurar. Atomun neredeyse tamamı boşluktur; çekirdek bir futbol topu olsaydı elektronlar kilometrelerce ötede olurdu. Dmitri Mendeleyev 1869'da elementleri düzenleyip henüz bulunmamış olanların yerini bile boş bıraktı.
+> Elementin kimliği proton sayısıdır.
+? Bir atomun hangi element olduğunu ne belirler? | Proton sayısı | Nötron sayısı | Elektron hızı | Atomun rengi | Nötron sayısı değişirse aynı elementin izotopu oluşur.
+? Periyodik tabloyu 1869'da düzenleyen kimyacı kimdir? | Mendeleyev | Lavoisier | Dalton | Marie Curie | Boş bıraktığı yerlere uyan galyum ve germanyum sonradan bulundu.
+? Hangi parçacık yüksüzdür? | Nötron | Proton | Elektron | Pozitron | Nötronu 1932'de James Chadwick keşfetti.
+@2 Newton'ın üç yasası
+Isaac Newton 1687'de Principia adlı eserinde hareketi üç yasaya indirdi. Birincisi eylemsizlik: Dışarıdan kuvvet etki etmedikçe cisim durumunu korur; otobüs fren yapınca öne savrulman bundandır. İkincisi: Kuvvet, kütle ile ivmenin çarpımıdır. Üçüncüsü: Her etkiye eşit ve zıt bir tepki vardır; roket gazı aşağı iter, gaz da roketi yukarı iter. Newton aynı eserde elmayı düşüren kuvvetle Ay'ı yörüngede tutan kuvvetin aynı olduğunu gösterdi. Gök ile yer ilk kez tek yasaya bağlandı.
+> Eylemsizlik, F=ma, etki-tepki.
+? Araç aniden durunca öne savrulmamız hangi ilkeyle açıklanır? | Eylemsizlik | Kütleçekim | Etki-tepki | Kaldırma kuvveti | Gövden hareketini sürdürmek ister.
+? Roketin yükselmesi en doğrudan hangi yasayla açıklanır? | Etki-tepki | Eylemsizlik | Enerjinin korunumu | Pascal ilkesi | Bu yüzden roket havasız ortamda da ilerler.
+? Newton'ın hareket yasalarını yayımladığı eser hangisidir? | Principia | Almagest | Türlerin Kökeni | Optik Kitabı | Tam adı Doğa Felsefesinin Matematiksel İlkeleri'dir.
+@2 Sıcaklık, ısı ve mutlak sıfır
+Sıcaklık taneciklerin ortalama hareketini, ısı ise bir yerden diğerine akan enerjiyi anlatır. Bir çaydanlık kaynar su, ılık bir havuzdan daha sıcaktır ama havuzdaki toplam enerji çok daha fazladır. Isı kendiliğinden hep sıcaktan soğuğa akar: Soğuk içeceğe "soğukluk" girmez, elinin ısısı çıkar. Metalin tahtadan soğuk gelmesi de ısıyı elinden hızla çektiği içindir. Taneciklerin hareketi eksi 273,15 derecede en aza iner; buna mutlak sıfır denir ve Kelvin ölçeği buradan başlar.
+> Soğuk diye akan bir şey yoktur; akan ısıdır.
+? Aynı odadaki metal neden tahtadan soğuk hissedilir? | Isıyı elden daha hızlı iletir | Sıcaklığı daha düşüktür | Daha ağırdır | Isı üretir | İkisinin sıcaklığı aynıdır, iletkenlikleri farklıdır.
+? Mutlak sıfır kaç santigrat derecedir? | −273,15 | −100 | 0 | −459,67 | −459,67 aynı noktanın Fahrenhayt karşılığıdır.
+? Isı kendiliğinden hangi yönde akar? | Sıcaktan soğuğa | Soğuktan sıcağa | Yukarıdan aşağıya | Ağırdan hafife | Buzdolabı bunu tersine çevirmek için enerji harcar.
+@3 Işık: hem dalga hem parçacık
+Görünür ışık, elektromanyetik tayfın küçük bir dilimidir. Radyo dalgaları, mikrodalga, kızılötesi, görünür ışık, morötesi, X ve gama ışınları aynı ailedendir; aralarındaki fark dalga boyudur. Dalga boyu kısaldıkça enerji artar, bu yüzden X ışını dokuya zarar verebilir. Işık girişim yaparken dalga, metalden elektron koparırken parçacık gibi davranır. Einstein 1921 Nobel'ini görelilikle değil, bu fotoelektrik olayın açıklamasıyla aldı. Gökyüzü mavidir, çünkü hava kısa dalgalı mavi ışığı kırmızıdan daha çok saçar.
+> Dalga boyu kısaldıkça enerji artar.
+? Einstein Nobel Ödülü'nü hangi çalışmasıyla aldı? | Fotoelektrik olay | Genel görelilik | E=mc² | Atom bombası | Görelilik o yıllarda hâlâ tartışmalı bulunuyordu.
+? Gökyüzü neden mavidir? | Hava mavi ışığı daha çok saçar | Denizi yansıtır | Uzay mavidir | Ozon mavi boyar | Gün batımında ışık uzun yol alır, mavi saçılır ve geriye kızıl kalır.
+? Hangisinin dalga boyu en kısadır? | Gama ışını | Kızılötesi | Radyo dalgası | Görünür ışık | En kısa dalga boyu, en yüksek enerji demektir.
+@3 Büyük Patlama'nın kanıtları
+Evren yaklaşık 13,8 milyar yaşındadır. Büyük Patlama uzayın içinde bir yerde olan bir patlama değil, uzayın kendisinin genişlemeye başlamasıdır. Üç güçlü kanıt vardır. Edwin Hubble 1929'da uzak galaksilerin bizden uzaklaştığını gösterdi. Penzias ve Wilson 1960'larda her yönden gelen kozmik mikrodalga arka plan ışımasını buldu; bu, genç evrenin soğumuş ışığıdır. Son olarak evrendeki hidrojen ve helyum oranı kuramın öngörüsüyle uyuşur. Daha ağır elementlerin çoğu ise yıldızlarda ve yıldız patlamalarında oluştu.
+> Genişleme, arka plan ışıması, hidrojen-helyum oranı: üç kanıt.
+? Evrenin yaşı yaklaşık kaçtır? | 13,8 milyar yıl | 4,5 milyar yıl | 65 milyon yıl | 100 milyar yıl | 4,5 milyar yıl Dünya'nın yaşıdır.
+? Kozmik arka plan ışıması nedir? | Genç evrenden kalan ışıma | Güneş'in radyo yayını | Kara deliklerin sesi | Uydu parazitleri | Penzias ve Wilson onu ilk başta antenlerindeki bir gürültü sanmıştı.
+? Vücudundaki demir ve kalsiyum gibi elementler nerede oluştu? | Yıldızlarda | Büyük Patlama anında | Dünya'nın çekirdeğinde | Okyanuslarda | Carl Sagan'ın "yıldız tozuyuz" sözü bunu anlatır.
+@4 Entropi ve zamanın oku
+Kırılan bardak neden kendiliğinden toplanmaz? Çünkü dağınık dizilişlerin sayısı, düzenli olanlardan akıl almaz ölçüde fazladır. Entropi bu olasılığın ölçüsüdür ve termodinamiğin ikinci yasasına göre yalıtılmış bir sistemde azalmaz. Fizikteki yasaların çoğu zamanda ileri geri aynı işlerken geçmişle geleceği ayıran budur; Arthur Eddington buna "zamanın oku" dedi. Canlılar düzen kurarak yasayı çiğnemez: Besinden enerji alır, çevreye ısı yayar ve toplam entropiyi artırırlar. Ludwig Boltzmann'ın bu ilişkiyi kuran formülü mezar taşında yazılıdır.
+> Entropi olasılıktır; dağınıklık çok daha olasıdır.
+? Entropi formülü mezar taşına kazınan fizikçi kimdir? | Boltzmann | Kelvin | Carnot | Planck | S = k log W formülü Viyana'daki mezarında yer alır.
+? Canlıların düzen kurması ikinci yasayı neden çiğnemez? | Çevrenin entropisini daha çok artırırlar | Canlılar yasa dışındadır | Enerji harcamazlar | Isıları sabittir | Yasa yalıtılmış sistemler için geçerlidir; canlı açık bir sistemdir.
+? "Zamanın oku" deyimi kimindir? | Arthur Eddington | Stephen Hawking | Albert Einstein | Isaac Newton | Eddington 1919'daki tutulma gözlemiyle genel göreliliği de sınamıştı.
+@4 Görelilik günlük hayatta
+Özel görelilik (1905) ışık hızının her gözlemci için aynı olduğunu söyler; bunun bedeli zamanın göreli olmasıdır. Hızlı hareket eden saat yavaş işler. Genel görelilik (1915) kütleçekimini uzay-zamanın bükülmesi olarak anlatır: Kütleye yakın yerde zaman da yavaş akar. GPS uydularındaki saatler hız yüzünden günde yaklaşık 7 mikrosaniye geri kalır, zayıf çekim yüzünden 45 mikrosaniye ileri gider. Bu net 38 mikrosaniye düzeltilmezse konum hatası günde kilometreleri bulur. Kütleçekim dalgaları ilk kez 2015'te ölçüldü.
+> Hız zamanı yavaşlatır, kütleçekim de yavaşlatır; GPS ikisini de hesaplar.
+? Genel göreliliğe göre kütleçekim nedir? | Uzay-zamanın bükülmesi | Manyetik bir kuvvet | Işığın basıncı | Atomların titreşimi | Wheeler'ın sözüyle: Madde uzaya nasıl büküleceğini, uzay maddeye nasıl hareket edeceğini söyler.
+? Kütleçekimin güçlü olduğu yerde saatler nasıl işler? | Daha yavaş | Daha hızlı | Aynı hızda | Geriye doğru | Yeryüzündeki saat, yüksekteki uydunun saatinden yavaş işler.
+? Kütleçekim dalgalarını ilk ölçen gözlemevi hangisidir? | LIGO | Hubble | CERN | Arecibo | Sinyal, çarpışan iki kara delikten gelmişti.
+@5 Kuantum dünyasını doğru anlatmak
+Kuantum mekaniğinde bir parçacığın durumu olasılık veren bir dalga fonksiyonuyla betimlenir. Heisenberg belirsizlik ilkesi, konum ile momentumun aynı anda keskin değerlere sahip olamayacağını söyler; bu aletin kusuru değil, doğanın özelliğidir. Süperpozisyon, ölçümden önce durumların birleşimidir. Dolanıklıkta iki parçacığın sonuçları uzaktan ilişkilidir, ama bununla ışıktan hızlı mesaj yollanamaz. Schrödinger'in kedisi bir deney değil, kuramı günlük nesnelere uygulamanın tuhaflığını gösteren bir düşünce deneyidir. Ölçümün ne olduğu hâlâ tartışılır.
+> Belirsizlik ölçüm hatası değildir; dolanıklık mesaj taşımaz.
+? Schrödinger'in kedisi aslında neyi amaçlıyordu? | Kuramın tuhaf sonucunu göstermeyi | Hayvan deneyi yapmayı | Zaman yolculuğunu kanıtlamayı | Radyasyonun zararını ölçmeyi | Schrödinger yaygın yoruma itiraz ediyordu.
+? Dolanıklık ile ne yapılamaz? | Işıktan hızlı mesaj göndermek | Güvenli anahtar üretmek | Kuantum hesaplama yapmak | Bell deneyleri kurmak | Sonuçlar ilişkili ama rastgeledir; bilgi için olağan bir kanal gerekir.
+? Belirsizlik ilkesi neyin sonucudur? | Doğanın dalgalı yapısının | Aletlerin yetersizliğinin | Gözlemcinin dikkatsizliğinin | Sıcaklığın | Mükemmel bir aletle bile sınır ortadan kalkmaz.
+@5 Karanlık madde ve karanlık enerji
+Bildiğimiz atomlar evrenin enerji içeriğinin yalnızca yaklaşık yüzde 5'idir. Yaklaşık yüzde 27'si karanlık maddedir: Işık yaymaz ama çekimi hissedilir. Vera Rubin 1970'lerde galaksilerin dış bölgelerindeki yıldızların beklenenden hızlı döndüğünü ayrıntılı biçimde gösterdi. Kalan yaklaşık yüzde 68, genişlemeyi hızlandıran karanlık enerjidir; bu hızlanma 1998'de uzak süpernovalarla keşfedildi. İkisi ayrı şeylerdir: Biri toplar, diğeri uzaklaştırır. Ne olduklarını bilmiyoruz; adları birer açıklama değil, cehaletimizin etiketleridir.
+> Karanlık madde çeker, karanlık enerji genişlemeyi hızlandırır.
+? Galaksilerin dönüş hızlarıyla karanlık maddeye güçlü kanıt sunan astronom kimdir? | Vera Rubin | Jocelyn Bell Burnell | Caroline Herschel | Henrietta Leavitt | Bell Burnell atarcaları, Leavitt ise uzaklık ölçmeye yarayan değişen yıldız ilişkisini buldu.
+? Evrenin hızlanarak genişlediği hangi gözlemle anlaşıldı? | Uzak süpernovalar | Ay tutulmaları | Kuyruklu yıldızlar | Güneş lekeleri | Keşif 2011 Nobel Fizik Ödülü'nü getirdi.
+? Bildiğimiz sıradan madde evrenin yaklaşık yüzde kaçıdır? | 5 | 27 | 68 | 95 | Kalanı karanlık madde ve karanlık enerjidir.
+# canli
+! 1 Kanı vücuda pompalayan organ hangisidir? | Kalp | Karaciğer | Akciğer | Böbrek
+! 2 Bitkiler fotosentezde hangi gazı kullanır? | Karbondioksit | Oksijen | Azot | Metan
+! 3 İnsan hücrelerinde normalde kaç kromozom bulunur? | 46 | 23 | 48 | 64
+! 4 Hücrenin enerji üretiminde baş rolü oynayan organel hangisidir? | Mitokondri | Ribozom | Golgi aygıtı | Lizozom
+! 5 DNA'daki bilgiyi kopyalayarak ribozoma taşıyan molekül hangisidir? | Mesajcı RNA | Transfer RNA | ATP | Kolajen
+@1 Bedenin büyük sistemleri
+Kalp günde yaklaşık yüz bin kez atar. Sağ yarısı kanı akciğere, sol yarısı bütün vücuda gönderir. Atardamar kanı kalpten götürür, toplardamar kalbe getirir. Akciğer oksijeni alır, karbondioksiti verir. Karaciğer beş yüzden fazla iş yapar: zehirleri arıtır, safra üretir, şeker depolar. Böbrekler kanı süzer ve idrar oluşturur. En büyük organ deridir. Yetişkin bir insanda 206 kemik vardır; bebekte daha fazladır, çünkü bazıları büyürken kaynaşır.
+> Atardamar götürür, toplardamar getirir; en büyük organ deridir.
+? İnsan vücudunun en büyük organı hangisidir? | Deri | Karaciğer | Akciğer | Beyin | En büyük iç organ ise karaciğerdir.
+? Atardamarların tanımı hangisidir? | Kanı kalpten götüren damarlar | Kanı kalbe getiren damarlar | Kirli kan damarları | En ince damarlar | Akciğer atardamarı kirli kan taşır; bu yüzden tanım kanın temizliğine göre yapılmaz.
+? Yetişkin iskeletinde kaç kemik vardır? | 206 | 106 | 306 | 270 | Bebeklerde yaklaşık 270 kemik ve kıkırdak parça bulunur.
+@1 Fotosentez: hayatın mutfağı
+Bitkiler güneş ışığı, su ve havadaki karbondioksitle şeker üretir, artık olarak oksijen verir. Bu işi yapraktaki yeşil klorofil başlatır. Klorofil kırmızı ve mavi ışığı soğurur, yeşili büyük ölçüde yansıtır; yaprağı bu yüzden yeşil görürüz. Bir ağacın kütlesinin çoğu topraktan değil, havadaki karbondan gelir. Bitkiler de solunum yapar, yani gece gündüz oksijen tüketir. Atmosferdeki oksijenin yaklaşık yarısını okyanuslardaki mikroskobik canlılar üretir.
+> Ağaç, kütlesinin çoğunu havadan yapar.
+? Bir ağacın kuru kütlesinin çoğu nereden gelir? | Havadaki karbondioksitten | Topraktaki minerallerden | Gübreden | Köklerdeki bakterilerden | Van Helmont'un 17. yüzyıldaki söğüt deneyi, kütlenin topraktan gelmediğini göstermişti.
+? Yapraklar neden yeşil görünür? | Klorofil yeşil ışığı yansıtır | Klorofil yeşil ışığı soğurur | Toprak yeşil boya verir | Oksijen yeşildir | Soğurulan değil, yansıyan renk göze ulaşır.
+? Bitkiler geceleri ne yapar? | Solunumla oksijen tüketir | Fotosentezi hızlandırır | Tümüyle durur | Oksijen depolar | Solunum gündüz de sürer ama fotosentez onu bastırır.
+@2 Evrimi doğru anlamak
+Charles Darwin 1859'da Türlerin Kökeni'ni yayımladı. Doğal seçilim basittir: Bireyler farklıdır, farkların bir kısmı kalıtılır, ortama uyanlar daha çok yavru bırakır. Zamanla topluluk değişir. "İnsan maymundan geldi" sözü yanlıştır; insan ile şempanze yaklaşık 6-7 milyon yıl önce yaşamış ortak bir atadan ayrılmıştır. "En güçlü olan yaşar" da eksiktir, çünkü önemli olan güç değil uyumdur. Antibiyotiğe dirençli bakteriler evrimin gözümüzün önünde işleyen bir örneğidir. Alfred Russel Wallace aynı fikre bağımsız ulaşmıştı.
+> Seçilen güç değil uyumdur; atamız maymun değil, ortak atadır.
+? Doğal seçilime Darwin'den bağımsız ulaşan bilim insanı kimdir? | Alfred Russel Wallace | Gregor Mendel | Jean-Baptiste Lamarck | Louis Pasteur | İkisinin yazıları 1858'de birlikte sunuldu.
+? İnsan ile şempanze arasındaki ilişki nedir? | Ortak bir atadan geldiler | İnsan şempanzeden türedi | Hiçbir bağları yok | Aynı türdürler | Kuzen benzetmesi, dede benzetmesinden daha doğrudur.
+? Antibiyotik direnci neyin örneğidir? | Doğal seçilimin | Fotosentezin | Klonlamanın | Bağışıklığın | Dirençli bakteriler sağ kalıp çoğalır; direnen insan değil bakteridir.
+@2 Virüs, bakteri ve aşı
+Bakteri tek hücreli bir canlıdır ve kendi başına çoğalır; çoğu zararsız, bir kısmı yaşamsaldır. Virüs çok daha küçüktür, çoğalmak için bir hücreyi ele geçirmek zorundadır. Bu yüzden antibiyotik bakteriye etki eder, grip ve nezle virüslerine etmez. Aşı, bağışıklık sistemine mikrobun zararsız bir parçasını ya da tarifini göstererek onu önceden eğitir. Edward Jenner 1796'da inek çiçeğiyle çiçek hastalığına karşı korunma sağladı; hastalık 1980'de yeryüzünden silindi. Fleming ise 1928'de penisilini keşfetti.
+> Antibiyotik virüse işlemez; aşı bağışıklığı önceden eğitir.
+? Antibiyotikler gribe neden etki etmez? | Gribi virüs yapar | Dozu düşüktür | Grip mantar hastalığıdır | Mide onları yok eder | Gereksiz kullanım bakterilerde direnci artırır.
+? Aşıyla yeryüzünden tümüyle silinen insan hastalığı hangisidir? | Çiçek | Kızamık | Verem | Sıtma | Dünya Sağlık Örgütü bunu 1980'de ilan etti.
+? Penisilini kim keşfetti? | Alexander Fleming | Edward Jenner | Robert Koch | Jonas Salk | Salk çocuk felci aşısını geliştirdi, Koch verem basilini buldu.
+@3 DNA: dört harfli kitap
+DNA, dört bazdan oluşan bir dizidir: A, T, G ve C. A ile T, G ile C eşleşir; bu sayede sarmal açıldığında her iplik diğerinin kalıbı olur. Watson ve Crick 1953'te çift sarmal modelini yayımlarken Rosalind Franklin'in X ışını görüntüsünden yararlandı, fakat katkısı uzun süre yeterince anılmadı. Franklin 1958'de öldüğü için 1962'deki Nobel'e aday olamadı. İnsan genomunda yaklaşık 3 milyar baz çifti ve 20 bin kadar protein kodlayan gen vardır.
+> A-T, G-C eşleşir; çift sarmalın gizli kahramanı Rosalind Franklin'dir.
+? DNA'da adenin hangi bazla eşleşir? | Timin | Guanin | Sitozin | Urasil | RNA'da timinin yerini urasil alır.
+? DNA'nın yapısının çözülmesinde X ışını görüntüsü kritik olan bilim insanı kimdir? | Rosalind Franklin | Marie Curie | Barbara McClintock | Lise Meitner | "Fotoğraf 51" sarmal yapının güçlü bir kanıtıydı.
+? İnsanda yaklaşık kaç protein kodlayan gen vardır? | 20 bin | 2 bin | 2 milyon | 200 bin | Genom Projesi öncesinde bu sayının çok daha yüksek olduğu sanılıyordu.
+@3 Beyin ve hafıza nasıl çalışır?
+Beyin vücut ağırlığının yaklaşık yüzde 2'sidir ama enerjinin yüzde 20'sini harcar. "Beynimizin yüzde 10'unu kullanıyoruz" sözü bir efsanedir; görüntüleme hemen her bölgenin çalıştığını gösterir. Yaklaşık 86 milyar sinir hücresi sinaps denen bağlantılarla haberleşir. Hipokampus yeni anıların kaydında kritik rol oynar. Öğrenmek bu bağlantıların güçlenmesidir. Aralıklı tekrar ve kendini sınamak, metni yeniden okumaktan daha kalıcı öğretir. Uyku sırasında gün içinde öğrenilenler pekişir.
+> Yeniden okumak değil, hatırlamaya çalışmak öğretir.
+? Yeni anıların oluşmasında kritik beyin bölgesi hangisidir? | Hipokampus | Beyincik | Omurilik soğanı | Görme korteksi | Hipokampusu alınan H.M. adlı hasta yeni anı oluşturamıyordu.
+? "Beynin yüzde 10'u" iddiası için hangisi doğrudur? | Bir efsanedir | Einstein'ın kanıtıdır | Yalnız uykuda geçerlidir | Çocuklar için doğrudur | Hiç kullanılmayan büyük bir beyin bölgesi yoktur.
+? Kalıcı öğrenmede hangisi daha etkilidir? | Aralıklı tekrar ve kendini sınama | Metnin altını çizme | Tek gecede çalışma | Metni arka arkaya okuma | Bu uygulamadaki tekrar düzeni de bu bulguya dayanır.
+@4 Hücrenin içindeki eski misafir
+Mitokondri, hücrenin enerji parası olan ATP'yi üretir. Şaşırtıcı olan kendi DNA'sına sahip olmasıdır. Endosimbiyoz kuramına göre mitokondri, bir buçuk milyar yıldan uzun süre önce başka bir hücrenin içine yerleşen bir bakteriydi; zamanla ortaklık kalıcı oldu. Bitkilerdeki kloroplast da siyanobakteriden gelir. Kuramı 1967'de Lynn Margulis güçlü biçimde savundu ve makalesi birçok dergiden geri çevrildi. Mitokondri DNA'sı neredeyse yalnızca anneden geçer; bu yüzden soy araştırmalarında anne hattını izlemeye yarar.
+> Mitokondri, içimize yerleşmiş eski bir bakteridir; anneden geçer.
+? Mitokondrinin bakteri kökenli olduğunu savunan kurama ne ad verilir? | Endosimbiyoz | Panspermi | Epigenez | Homeostaz | Endo iç, simbiyoz birlikte yaşama demektir.
+? Kuramı 1967'de güçlü biçimde savunan biyolog kimdir? | Lynn Margulis | Jane Goodall | Rachel Carson | Francis Crick | Rachel Carson, Sessiz Bahar ile çevre hareketine öncülük etti.
+? Mitokondri DNA'sı kimden kalıtılır? | Neredeyse yalnızca anneden | Yalnızca babadan | İkisinden eşit | Büyükbabadan | Bu hat geriye izlenerek "mitokondriyal Havva"ya ulaşılır.
+@4 Beş büyük yok oluş
+Yaşam tarihinde beş büyük kitlesel yok oluş sayılır. En ağırı yaklaşık 252 milyon yıl önceki Permiyen sonu yok oluşudur; deniz türlerinin büyük çoğunluğu kayboldu, başlıca şüpheli Sibirya'daki dev volkanizmadır. En ünlüsü 66 milyon yıl önce dinozor çağını bitirdi. Luis ve Walter Alvarez, 1980'de bu döneme ait katmandaki yüksek iridyumdan göktaşı çarpmasını çıkardı; krater Meksika'daki Chicxulub'da bulundu. Kuşlar, sağ kalan dinozorların torunlarıdır. Bugün birçok bilim insanı insan kaynaklı bir altıncı yok oluştan söz ediyor.
+> En ağırı Permiyen, en ünlüsü Kretase sonu; kuşlar yaşayan dinozorlardır.
+? Dinozorları bitiren çarpmanın krateri nerededir? | Meksika, Chicxulub | ABD, Arizona | Rusya, Tunguska | Güney Afrika, Vredefort | Yucatán Yarımadası'nda, yer altında gömülüdür.
+? Göktaşı hipotezinin ilk kimyasal ipucu hangi elementti? | İridyum | Uranyum | Altın | Cıva | İridyum yer kabuğunda az, göktaşlarında çoktur.
+? En ağır yok oluş hangi dönemin sonunda yaşandı? | Permiyen | Kretase | Devoniyen | Triyas | "Büyük Ölüm" diye de anılır.
+@5 Genden proteine, CRISPR'a
+Moleküler biyolojinin merkezi ilkesine göre bilgi DNA'dan RNA'ya, RNA'dan proteine akar. Üç harflik her kodon bir amino asidi gösterir. HIV gibi retrovirüsler bilgiyi RNA'dan DNA'ya geri yazar. Epigenetik, dizi değişmeden genlerin açılıp kapanmasını inceler. CRISPR ise bakterilerin virüslere karşı savunmasından uyarlanan bir gen düzenleme aracıdır; Emmanuelle Charpentier ve Jennifer Doudna'ya 2020 Nobel Kimya Ödülü'nü getirdi. Orak hücre hastalığı için ilk CRISPR tedavisi 2023 sonunda onaylandı. Kalıtılabilir düzenlemeler ise ciddi etik tartışma konusudur.
+> DNA'dan RNA'ya, RNA'dan proteine; CRISPR bakteriden öğrenilen makastır.
+? CRISPR doğada hangi canlıların savunma sistemidir? | Bakterilerin | Memelilerin | Bitkilerin | Mantarların | Bakteriler geçmişte karşılaştıkları virüslerin dizisini saklar.
+? Epigenetik neyi inceler? | Dizi değişmeden gen etkinliğinin değişmesini | Yeni türlerin oluşmasını | Kromozom sayısını | Protein sindirimini | Metilasyon, en çok bilinen epigenetik işarettir.
+? Bir amino asidi kodlayan üçlü baz dizisine ne denir? | Kodon | Alel | Ekson | Plazmit | 64 kodon, 20 amino asidi ve dur sinyallerini kodlar.
+@5 Tıbbi haberleri doğru okumak
+"Kahve içenler daha uzun yaşıyor" bir ilişkidir, neden olmayabilir. Kahve içenler başka bakımlardan da farklı olabilir; buna karıştırıcı etken denir. En güçlü tekil kanıt, kişilerin gruplara kurayla ayrıldığı randomize kontrollü deneydir. Çift kör deneyde kimin ilaç aldığını ne hasta ne araştırmacı bilir. Birçok deneyi birleştiren çalışmaya meta-analiz denir. "Risk yüzde 50 arttı" cümlesinde tabanı sor: On binde 2'den 3'e çıkış da yüzde 50'dir. Plasebo etkisi, beklentinin belirtileri hafifletmesidir.
+> Üç soru sor: Deney mi gözlem mi, kaç kişi, mutlak risk kaç?
+? Risk on binde 2'den 3'e çıkarsa göreli artış yüzde kaçtır? | 50 | 1 | 0,01 | 150 | Mutlak artış ise yalnızca on binde 1'dir.
+? Çift kör deneyde kimler ilacın kimde olduğunu bilmez? | Hasta ve araştırmacı | Yalnız hasta | Yalnız eczacı | Yalnız araştırmacı | Amaç beklentinin sonucu etkilemesini önlemektir.
+? "Karıştırıcı etken" ne demektir? | İki değişkeni de etkileyen üçüncü etken | Yanlış ölçüm yapan alet | Deneyden ayrılan kişi | İlacın yan etkisi | Yazın hem dondurma satışı hem boğulmalar artar; ortak neden sıcaktır.
+# edebiyat
+! 1 "İnce Memed" romanının yazarı kimdir? | Yaşar Kemal | Orhan Kemal | Kemal Tahir | Sabahattin Ali
+! 2 "Suç ve Ceza"nın kahramanı kimdir? | Raskolnikov | Bazarov | Vronski | Oblomov
+! 3 "Tutunamayanlar"ın yazarı kimdir? | Oğuz Atay | Yusuf Atılgan | Ahmet Hamdi Tanpınar | Adalet Ağaoğlu
+! 4 "Kayıp Zamanın İzinde" kimin eseridir? | Marcel Proust | Émile Zola | Albert Camus | André Gide
+! 5 Divan şiirinde "Sebk-i Hindî" akımının Türkçedeki büyük temsilcisi kimdir? | Şeyh Galip | Baki | Ahmet Paşa | Şeyhî
+@1 Türk romanının köşe taşları
+Halide Edib'in Ateşten Gömlek romanı Kurtuluş Savaşı'nı içinden anlatır. Reşat Nuri'nin Çalıkuşu'nda öğretmen Feride Anadolu'yu dolaşır. Sabahattin Ali'nin Kürk Mantolu Madonna'sında silik görünen Raif Efendi'nin defterinden Berlin'de geçmiş bir aşk çıkar. Yaşar Kemal'in İnce Memed'i Çukurova'da ağa zulmüne başkaldıran bir gencin destanıdır. Orhan Pamuk ise 2006'da Nobel Edebiyat Ödülü'nü alan ilk Türk yazar oldu; Benim Adım Kırmızı romanı 16. yüzyıl nakkaşlarının dünyasında geçer.
+> Feride: Çalıkuşu. Raif Efendi: Kürk Mantolu Madonna. Memed: Çukurova.
+? "Kürk Mantolu Madonna"nın yazarı kimdir? | Sabahattin Ali | Sait Faik Abasıyanık | Peyami Safa | Reşat Nuri Güntekin | Madonna diye anılan kadın, ressam Maria Puder'dir.
+? Orhan Pamuk Nobel'i hangi yıl aldı? | 2006 | 1998 | 2014 | 2001 | Edebiyat dalında ödülü alan ilk Türk yazardır.
+? Feride hangi romanın kahramanıdır? | Çalıkuşu | Ateşten Gömlek | Yaprak Dökümü | Aşk-ı Memnu | Ateşten Gömlek'in kahramanı Ayşe'dir.
+@1 Dünya klasiklerine giriş
+Cervantes'in Don Kişot'u (1605) çok şövalye romanı okuyup yel değirmenlerine saldıran bir soyluyu anlatır ve ilk modern roman sayılır. Shakespeare'in Hamlet'i "Olmak ya da olmamak" sorusunu sorar. Victor Hugo'nun Sefiller'inde Jean Valjean ekmek çaldığı için kürek mahkûmu olur. Dostoyevski'nin Suç ve Ceza'sında Raskolnikov, tefeci kadını öldürüp kendi vicdanına yenilir. Tolstoy'un Anna Karenina'sı şöyle başlar: "Mutlu aileler birbirine benzer; her mutsuz aile kendince mutsuzdur."
+> Don Kişot, Hamlet, Valjean, Raskolnikov: dört karakter, dört klasik.
+? İlk modern roman sayılan eser hangisidir? | Don Kişot | Sefiller | Robinson Crusoe | Decameron | Decameron bir öykü derlemesidir.
+? Jean Valjean hangi eserde yer alır? | Sefiller | Notre Dame'ın Kamburu | Kırmızı ve Siyah | Germinal | Peşindeki polis müfettişi Javert'dir.
+? "Mutlu aileler birbirine benzer" cümlesiyle başlayan roman hangisidir? | Anna Karenina | Savaş ve Barış | Madame Bovary | Babalar ve Oğullar | İkisi de Tolstoy'un olsa da cümle Anna Karenina'nındır.
+@2 Şiirde devrim: Garip ve Nâzım
+Nâzım Hikmet 1920'lerde serbest nazmı Türk şiirine yerleştirdi; ölçü ve kafiye zorunluluğunu bıraktı. Memleketimden İnsan Manzaraları'nı büyük ölçüde hapiste yazdı. 1941'de Orhan Veli, Oktay Rifat ve Melih Cevdet, Garip adlı kitapla sıradan insanı ve günlük dili şiire soktu; "Yazık oldu Süleyman Efendi'ye" dizesi simge oldu. 1950'lerin İkinci Yeni akımı ise tersine, imgeyi ve kapalı anlatımı öne çıkardı: Cemal Süreya, Turgut Uyar, Edip Cansever, Ece Ayhan.
+> Garip sadeleştirdi, İkinci Yeni yeniden derinleştirdi.
+? Garip akımının üç kurucusundan biri hangisidir? | Oktay Rifat | Cemal Süreya | Attilâ İlhan | Necip Fazıl | Diğer ikisi Orhan Veli ve Melih Cevdet Anday'dır.
+? İkinci Yeni şiirinin ayırt edici yanı nedir? | Yoğun imge ve kapalı anlatım | Hece ölçüsü | Köy yaşamı | Aruz ölçüsü | Garip'in sadeliğine bir tepkiydi.
+? "Memleketimden İnsan Manzaraları" kimindir? | Nâzım Hikmet | Ahmed Arif | Orhan Veli | Fazıl Hüsnü Dağlarca | Ahmed Arif'in ünlü kitabı Hasretinden Prangalar Eskittim'dir.
+@2 Halk edebiyatının sesleri
+13. yüzyılda Yunus Emre, "Yaratılanı severiz, Yaradan'dan ötürü" anlayışını yalın Türkçeyle söyledi; aynı çağda Mevlânâ Mesnevi'yi Farsça yazıyordu. Karacaoğlan aşkı ve doğayı, Pir Sultan Abdal başkaldırıyı, Dadaloğlu "Ferman padişahın, dağlar bizimdir" diyen göçebe direncini dile getirdi. Dede Korkut Kitabı Oğuzların destansı hikâyelerini taşır; Tepegöz öyküsü Homeros'un Kyklops'unu andırır. Son büyük âşık Veysel, 1973'te öldü.
+> Yunus Türkçe, Mevlânâ çoğunlukla Farsça yazdı; aynı yüzyılda yaşadılar.
+? Mesnevi hangi dilde yazılmıştır? | Farsça | Türkçe | Arapça | Urduca | O dönemde Anadolu'da edebiyat dili çoğunlukla Farsçaydı.
+? "Ferman padişahın, dağlar bizimdir" kimin sözüdür? | Dadaloğlu | Köroğlu | Karacaoğlan | Pir Sultan Abdal | Avşarların zorla yerleştirilmesine karşı söylenmiştir.
+? Tepegöz hangi eserde geçer? | Dede Korkut Kitabı | Kutadgu Bilig | Mesnevi | Divanü Lügati't-Türk | Basat adlı kahraman onu gözünden vurarak yener.
+@3 Modern Türk romanında iç dünya
+Ahmet Hamdi Tanpınar'ın Huzur'u ve Saatleri Ayarlama Enstitüsü, Doğu ile Batı arasında kalmış insanı anlatır; ikincisi aynı zamanda bürokrasi hicvidir. Yusuf Atılgan'ın Aylak Adam'ında C. kalabalıkta tek sahici sevgiyi arar. Oğuz Atay'ın Tutunamayanlar'ında (1971-72) Turgut Özben, intihar eden arkadaşı Selim Işık'ın izini sürer; roman ansiklopedi maddesinden şiire kadar biçimleri karıştırır. Bilinç akışı ve ironi, Türkçede bu kitaplarla olgunlaştı. Atay hayattayken pek anlaşılmadı; ünü ölümünden sonra büyüdü.
+> Tanpınar arada kalmışlığı, Atılgan yabancılaşmayı, Atay tutunamamayı yazdı.
+? "Saatleri Ayarlama Enstitüsü"nün anlatıcısı kimdir? | Hayri İrdal | Halit Ayarcı | Mümtaz | Turgut Özben | Halit Ayarcı enstitünün kurucusu, Mümtaz ise Huzur'un kahramanıdır.
+? Selim Işık hangi romanın kişisidir? | Tutunamayanlar | Huzur | Aylak Adam | Anayurt Oteli | Turgut Özben onun hayatını araştırır.
+? "Aylak Adam"ın kahramanı nasıl adlandırılır? | C. | K. | Zebercet | Bay Muannit | Zebercet, Atılgan'ın Anayurt Oteli'ndeki kâtiptir. K. ise Kafka'nındır.
+@3 Kafka, Camus ve saçma
+Kafka'nın Dönüşüm'ünde Gregor Samsa bir sabah böcek olarak uyanır; ailesinin ona davranışı asıl korkutucu olandır. Dava'da Josef K. ne suçtan yargılandığını hiç öğrenemez. "Kafkaesk" sözcüğü bu anlamsız ve boğucu düzeni anlatır. Camus'nün Yabancı'sında Meursault, annesinin cenazesinde ağlamadığı için de yargılanır. Camus'ye göre insan anlam arar, evren susar; bu gerilim saçmadır. Çözüm teslim olmak değil, bilerek yaşamaktır: "Sisifos'u mutlu düşünmek gerekir."
+> Kafkaesk: nedeni açıklanmayan, çıkışı bulunmayan boğucu düzen.
+? Josef K. hangi eserin kahramanıdır? | Dava | Dönüşüm | Yabancı | Şato | Şato'nun kahramanı yalnızca K. diye geçer.
+? "Kafkaesk" bir durum nasıldır? | Mantıksız ve boğucu bir bürokrasi gibi | Neşeli ve hareketli | Romantik ve hüzünlü | Kahramanca | Örnek: Bir belgeyi almak için, o belgenin zaten sende olmasının istenmesi.
+? Camus'ye göre "saçma" nedir? | Anlam arayan insan ile susan evren arasındaki gerilim | Gülünç bir şaka | Mantık hatası | Toplumsal düzen | Sisifos Söyleni bu düşünceyi işler.
+@4 Modernizm: roman kabuk değiştiriyor
+20. yüzyıl başında yazarlar olay yerine zihni anlatmaya yöneldi. James Joyce'un Ulysses'i (1922) Dublin'de tek bir günü, 16 Haziran 1904'ü anlatır ve yapısını Odysseia'dan alır; okurlar o günü Bloomsday diye kutlar. Virginia Woolf Mrs. Dalloway'de bilinç akışıyla bir günü örer, Kendine Ait Bir Oda'da kadının yazabilmesi için para ve oda gerektiğini savunur. Proust'ta çaya batırılan bir madlen, unutulmuş çocukluğu geri getirir. T. S. Eliot'ın Çorak Ülke'si de 1922'de çıktı.
+> 1922 modernizmin yılıdır: Ulysses ve Çorak Ülke.
+? Bloomsday hangi romanla ilgilidir? | Ulysses | Mrs. Dalloway | Dublinliler | Muhteşem Gatsby | Adını başkahraman Leopold Bloom'dan alır.
+? Proust'ta istemsiz hatırlamayı başlatan şey nedir? | Çaya batırılmış madlen | Eski bir fotoğraf | Bir tren düdüğü | Gül kokusu | "Proust anı" deyimi buradan gelir.
+? "Kendine Ait Bir Oda" neyi savunur? | Kadının yazmak için para ve özel alana gereksinimini | Ev dekorasyonunu | Yalnız yaşamanın zararını | Şiirin romana üstünlüğünü | Woolf, Shakespeare'in yetenekli ama hiç yazamamış bir kız kardeşini hayal eder.
+@4 Latin Amerika ve büyülü gerçekçilik
+Büyülü gerçekçilikte olağanüstü şeyler sıradan bir tonla anlatılır. Gabriel García Márquez'in Yüzyıllık Yalnızlık'ında (1967) Macondo kasabasında bir kadın çarşaf asarken göğe yükselir ve kimse pek şaşırmaz. Márquez 1982'de Nobel aldı. Juan Rulfo'nun kısacık Pedro Páramo'su ölülerin konuştuğu bir köyde geçer ve Márquez'i derinden etkiledi. Jorge Luis Borges ise labirentler, aynalar ve sonsuz kitaplıklarla düşünce öyküleri yazdı. 1960'larda bu yazarların dünyaca okunmasına "Boom" denir. Latife Tekin'in Sevgili Arsız Ölüm'ü Türkçedeki akraba örnektir.
+> Büyülü gerçekçilik, olağanüstünün sıradan sesle anlatılmasıdır.
+? Macondo hangi romanın geçtiği kasabadır? | Yüzyıllık Yalnızlık | Kolera Günlerinde Aşk | Pedro Páramo | Ruhlar Evi | Buendía ailesinin yedi kuşağı anlatılır.
+? "Babil Kitaplığı" öyküsünün yazarı kimdir? | Jorge Luis Borges | Julio Cortázar | Mario Vargas Llosa | Pablo Neruda | Borges uzun yıllar Arjantin Ulusal Kütüphanesi'ni yönetti.
+? Büyülü gerçekçiliğin temel özelliği nedir? | Olağanüstünün olağan gibi anlatılması | Bilimsel buluşlara dayanması | Yalnız masal yaratıkları içermesi | Gerçek belgeler kullanması | Fantastikten farkı, dünyanın geri kalanının tanıdık olmasıdır.
+@5 Divan şiirinin kapısını açmak
+Divan şiirinde mazmun denen kalıplaşmış imgeler vardır: Gül sevgili, bülbül âşık, servi sevgilinin boyudur. Şair bu ortak dağarcıktan yeni bir ses çıkarmakla ölçülür. Fuzuli'nin Leyla ile Mecnun'unda beşeri aşk ilahi aşka döner. Baki'nin Kanuni Mersiyesi görkemiyle anılır. Nedim İstanbul'un neşesini, Lale Devri'ni şiire taşıdı. Şeyh Galip'in Hüsn ü Aşk'ı, soyut ve ince imgeli Sebk-i Hindî'nin doruğudur. Gazel genellikle 5-15 beyittir; ilk beytine matla, en güzel beytine beytülgazel denir.
+> Mazmunu bilmek, divan şiirinin şifresini bilmektir.
+? Divan şiirinde "servi" genellikle neyin benzetmesidir? | Sevgilinin boyunun | Aşığın gözyaşının | Padişahın tahtının | Kışın gelişinin | Uzun ve düzgün oluşu nedeniyle kullanılır.
+? Gazelin ilk beytine ne denir? | Matla | Makta | Beytülgazel | Taç beyit | Makta gazelin son beytidir.
+? "Hüsn ü Aşk" kimin eseridir? | Şeyh Galip | Fuzuli | Nedim | Nabi | Galip onu yirmili yaşlarında, altı ay kadar kısa bir sürede yazdığını söyler.
+@5 Metin nasıl okunur? Kuramın araçları
+Roland Barthes "Yazarın Ölümü" (1967) denemesinde anlamı yazarın niyetinin değil, okurun kurduğunu savundu. Yapısalcılar metindeki karşıtlıklara ve ortak anlatı kalıplarına baktı. Rus biçimcisi Şklovski'nin yabancılaştırması, tanıdık olanı ilk kez görülüyormuş gibi göstermektir. Mihail Bahtin, romanda çatışan bağımsız sesler için "çokseslilik" terimini kullandı; örneği Dostoyevski'ydi. Julia Kristeva'nın "metinlerarasılık" terimi her metnin başka metinlerle konuştuğunu söyler. Güvenilmez anlatıcıda ise okur, anlatanın sözüne kuşkuyla bakmak zorundadır.
+> Bir metne üç soru: Kim konuşuyor, neyi saklıyor, hangi metinle konuşuyor?
+? "Yazarın Ölümü" denemesi kime aittir? | Roland Barthes | Michel Foucault | Umberto Eco | Jacques Derrida | Foucault aynı tartışmaya "Yazar Nedir?" ile katıldı.
+? Bahtin'in çokseslilik kavramına baş örneği kimdir? | Dostoyevski | Tolstoy | Balzac | Gogol | Karakterlerin sesi yazarın görüşüne indirgenmez.
+? Yabancılaştırma tekniği neyi amaçlar? | Tanıdık olanı yeniden fark ettirmeyi | Okuru metinden soğutmayı | Yabancı sözcük kullanmayı | Olayı gizlemeyi | Tolstoy'un bir atın gözünden anlattığı Holstomer, Şklovski'nin örneklerindendir.

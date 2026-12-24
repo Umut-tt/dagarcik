@@ -1,0 +1,200 @@
+1 ihmal | gereken ilgiyi göstermeme, savsaklama | Sağlığını {ihmal} edersen sonra bedelini ödersin.
+1 istikrar | düzenli ve dengeli biçimde sürme | Başarının sırrı bir günlük çaba değil, {istikrar}dır.
+1 tereddüt | karar verememe, duraksama | Soruyu duyunca bir an {tereddüt} etti.
+1 taviz | karşı tarafa ödün verme | İlkelerinden {taviz} vermeden anlaşmayı başardı.
+1 vahim | sonucu çok kötü olabilecek kadar ciddi | Raporda {vahim} bir hata bulundu.
+1 mütevazı | kendini övmeyen, gösterişsiz | O kadar ünlü olmasına karşın çok {mütevazı} biriydi.
+1 nadir | seyrek görülen, az bulunan | Bu kuş bölgemizde {nadir} görülür.
+1 cazip | çekici, istek uyandıran | Teklif {cazip} görünse de şartlarını iyi oku.
+1 tasarruf | tutumlu kullanma, biriktirme | Işıkları kapatarak elektrikten {tasarruf} ettik.
+1 kanaat | bir konuda oluşan görüş; azla yetinme | Benim {kanaat}im bu işin olacağı yönünde.
+1 itibar | saygınlık, güvenilirlik | Bir yalan yılların {itibar}ını silebilir.
+1 mecburiyet | zorunda olma durumu | Bunu isteyerek değil, {mecburiyet}ten yaptım.
+1 ısrar | bir istekte direnme, üsteleme | Gelmesi için çok {ısrar} ettik.
+1 önyargı | yeterli bilgi olmadan verilen peşin hüküm | Tanımadığın birine {önyargı}yla yaklaşma.
+1 empati | kendini başkasının yerine koyup duygusunu anlama | İyi bir yönetici çalışanıyla {empati} kurar.
+1 kriter | değerlendirmede kullanılan ölçüt | Seçimde tek {kriter} fiyat olmamalı.
+1 ayrıntı | bir bütünün küçük parçası, detay | Şeytan {ayrıntı}da gizlidir.
+1 gayret | bir iş için gösterilen çaba | Sınavı büyük bir {gayret}le kazandı.
+1 tahammül | güç bir duruma dayanma, katlanma | Gürültüye {tahammül}üm kalmadı.
+1 isabet | hedefi bulma, yerinde olma | Bu kararı almakla {isabet} ettin.
+1 rağbet | bir şeye gösterilen yoğun istek | Yeni sergi büyük {rağbet} gördü.
+1 telafi | bir kaybı ya da eksiği giderme | Kaçırdığın dersi hafta sonu {telafi} edebilirsin.
+1 aşikâr | açıkça belli olan | Yorgun olduğu yüzünden {aşikâr}dı.
+1 mübalağa | bir şeyi olduğundan büyük gösterme, abartma | Balığın boyunu anlatırken biraz {mübalağa} ediyor.
+1 teferruat | ikinci derecede önemli ince noktalar | Önce ana fikri anlat, {teferruat}a sonra gireriz.
+1 ivedi | gecikmeden yapılması gereken, acele | Bu {ivedi} bir konu, hemen aramalısın.
+1 kısıtlı | sınırlı, dar tutulmuş | {Kısıtlı} bir bütçeyle harika bir film çektiler.
+1 vesile | bir şeye yol açan uygun neden, fırsat | Bayram, küslerin barışmasına {vesile} oldu.
+1 tesadüf | önceden düşünülmemiş rastlantı | Onunla aynı trende olmamız tam bir {tesadüf}tü.
+1 emsal | örnek alınabilecek benzer durum | Bu karar sonraki davalara {emsal} olacak.
+1 cüret | saygı sınırını aşan cesaret | Bana yalancı demeye nasıl {cüret} edersin?
+1 imkân | bir işin olabilirliği, olanak | Yurt dışında okuma {imkân}ı buldu.
+1 azami | en çok, en yüksek | Asansör {azami} sekiz kişi taşır.
+1 asgari | en az, en düşük | Projeyi {asgari} masrafla bitirdik.
+1 muhtemel | olması beklenen, olası | {Muhtemel} bir gecikmeye karşı erken çıktık.
+1 mahcup | utanmış, sıkılgan | Adını unutunca çok {mahcup} oldum.
+1 merhamet | acıyıp koruma, yufka yüreklilik | Sokaktaki hayvanlara {merhamet} gösterdi.
+1 zarafet | incelik ve hoşluk | Her hareketinde doğal bir {zarafet} vardı.
+1 minnet | iyiliğe karşı duyulan borçluluk, şükran | Öğretmenini hep {minnet}le anar.
+1 öngörü | gelecekte olacağı kestirme yetisi | Krizi iki yıl önce haber vermesi büyük bir {öngörü}ydü.
+2 müphem | anlamı açık olmayan, belirsiz | Soruma {müphem} bir cevap verip konuyu değiştirdi. #a
+2 teyit | bir bilginin doğruluğunu onaylama | Haberi yayımlamadan önce iki kaynaktan {teyit} ettiler.
+2 münasip | uygun, yakışır | Toplantı için {münasip} bir gün bulalım.
+2 müsamaha | hoş görme, göz yumma | Geç kalanlara artık {müsamaha} gösterilmeyecek.
+2 feragat | hakkından kendi isteğiyle vazgeçme | Mirastaki payından kardeşi için {feragat} etti.
+2 vakur | ağırbaşlı ve onurlu | Acı haberi {vakur} bir sessizlikle karşıladı.
+2 mütereddit | kararsız, duraksayan | {Mütereddit} adımlarla kürsüye yürüdü.
+2 kifayet | yeterli gelme | Bu kadar kanıt mahkûmiyete {kifayet} etmez.
+2 riayet | kurala uyma, gözetme | Trafik kurallarına {riayet} etmek hayat kurtarır.
+2 mahrum | bir şeyden yoksun kalan | Çocukları oyundan {mahrum} bırakmayın.
+2 mütemadiyen | hiç ara vermeden, sürekli | Telefonu {mütemadiyen} çaldığı için konuşamadık.
+2 bilahare | daha sonra, sonradan | Ayrıntılar size {bilahare} bildirilecek.
+2 ehemmiyet | önem | Bu görüşmeye büyük {ehemmiyet} veriyorum.
+2 ihtilaf | anlaşmazlık, uyuşmazlık | İki komşu arasındaki sınır {ihtilaf}ı mahkemeye taşındı.
+2 mutabakat | bir konuda anlaşmaya varma | Taraflar ücret konusunda {mutabakat} sağladı.
+2 tahayyül | zihinde canlandırma, hayal etme | Yüz yıl sonrasını {tahayyül} etmek zor.
+2 kayıtsız | ilgi göstermeyen, umursamaz | Bu haksızlığa {kayıtsız} kalamam.
+2 tevazu | alçakgönüllülük | Ödülü alırken gösterdiği {tevazu} herkesi etkiledi.
+2 zafiyet | güçsüzlük, zayıf nokta | Sistemdeki güvenlik {zafiyet}i kapatıldı.
+2 ibret | olaydan çıkarılan ders | Bu iflas herkese {ibret} olmalı.
+2 meziyet | kişiyi üstün kılan nitelik | Dinlemeyi bilmek az bulunan bir {meziyet}tir.
+2 mesnet | dayanak, temel | İddiasının hiçbir {mesnet}i yok.
+2 ironi | söylenenin tersini kasteden ince alay; tersine dönen durum | İtfaiye binasının yanması acı bir {ironi}ydi.
+2 klişe | çok kullanılmaktan özgünlüğünü yitirmiş söz veya kalıp | Konuşması {klişe} cümlelerle doluydu.
+2 paradoks | kendi içinde çelişir görünen ama düşündüren durum | "Bildiğim tek şey hiçbir şey bilmediğim" ünlü bir {paradoks}tur.
+2 nüans | ince fark | İki kelime arasındaki {nüans}ı ancak usta bir çevirmen yakalar.
+2 polemik | sert yazılı ya da sözlü tartışma | İki yazar arasındaki {polemik} haftalarca sürdü.
+2 spekülasyon | kanıta dayanmayan tahmin; fiyat oyunu | Resmi açıklama gelene kadar her şey {spekülasyon}dur.
+2 konjonktür | bir dönemdeki genel ekonomik ve siyasi koşullar | Mevcut {konjonktür} yatırım için uygun değil.
+2 rasyonel | akla uygun, ölçülüp biçilmiş | Öfkeliyken {rasyonel} karar vermek zordur.
+2 sübjektif | kişiye göre değişen, öznel | Beğeni {sübjektif} bir konudur.
+2 manipülasyon | kişiyi ya da bilgiyi gizlice yönlendirme | Grafiğin eksenini kesmek açık bir {manipülasyon}dur.
+2 provokasyon | kışkırtma | Kalabalık {provokasyon}a gelmedi, sessizce dağıldı.
+2 lağvetmek | bir kurumu ya da kuralı kaldırmak | Yeni yönetim komisyonu {lağvetmek} istiyor.
+2 perçinlemek | sağlamlaştırmak, pekiştirmek | Bu zafer liderliğini {perçinlemek} için yeterliydi.
+2 nüfuz | sözünü geçirme gücü; içine işleme | Bölgede büyük {nüfuz} sahibi bir aileydi.
+2 vecize | derin anlam taşıyan kısa ve özlü söz | Duvarda Mevlânâ'dan bir {vecize} asılıydı.
+2 muvaffak | başarmış, başaran | Bunca engele karşın {muvaffak} oldu.
+2 ziyade | çok; daha çok | Yemekten {ziyade} sohbet için gelmiştik.
+2 heba | boşa gitme, ziyan olma | Bütün emeklerimiz bir gecede {heba} oldu.
+3 muğlak | anlaşılması güç, kapalı | Sözleşmedeki {muğlak} madde iki tarafça farklı yorumlandı. #a
+3 mütenakız | birbiriyle çelişen | Tanığın {mütenakız} ifadeleri dikkat çekti.
+3 temayül | bir yöne eğilim gösterme | Seçmende değişim yönünde bir {temayül} var.
+3 tefekkür | derin derin düşünme | Deniz kıyısında uzun bir {tefekkür}e daldı.
+3 müstesna | benzerlerinden üstün; kural dışı | Edebiyatımızda {müstesna} bir yeri vardır.
+3 mukayese | karşılaştırma | İki dönemi {mukayese} etmeden hüküm verme.
+3 tasavvur | zihinde tasarlama, biçimlendirme | Başka türlü bir kent {tasavvur} ediyordu.
+3 sarih | açık seçik, kuşkuya yer bırakmayan | Yasa bu konuda gayet {sarih}tir.
+3 vukuf | bir konuyu derinlemesine bilme | Osmanlı tarihine {vukuf}u hayranlık uyandırıyor.
+3 tezahür | belirme, kendini gösterme | Öfkesi sessizlik olarak {tezahür} etti.
+3 müteessir | üzülmüş; etkilenmiş | Vefat haberinden derinden {müteessir} olduk.
+3 beyhude | yararsız, boşuna | Onu ikna etmeye çalışmak {beyhude} bir çabaydı.
+3 zımnen | açıkça söylemeden, üstü kapalı | Susarak teklifi {zımnen} kabul etmiş oldu.
+3 meşakkat | güçlük, sıkıntı | Büyük bir {meşakkat}le yetiştirdi çocuklarını.
+3 tedrici | derece derece, yavaş yavaş ilerleyen | Değişim ani değil, {tedrici} olacak.
+3 iptidai | ilkel, gelişmemiş | Köyde {iptidai} yöntemlerle tarım yapılıyordu.
+3 münzevi | insanlardan uzak, yalnız yaşayan | Son yıllarını dağ evinde {münzevi} bir hayatla geçirdi.
+3 istihza | gizli ya da ince alay | Dudaklarında belli belirsiz bir {istihza} vardı.
+3 hasıl | ortaya çıkan, meydana gelen | Konuşmadan sonra bir uzlaşma {hasıl} oldu.
+3 müzmin | uzun süren, süreğen | {Müzmin} baş ağrısı yüzünden doktora gitti.
+3 dogma | sorgulanmadan doğru sayılan inanç | Bilim {dogma}ya değil kanıta dayanır.
+3 retorik | etkili ve inandırıcı konuşma sanatı | {Retorik} gücü yüksekti ama önerisi zayıftı.
+3 pragmatik | kuramdan çok işe yararlığa bakan | İdeolojik değil, {pragmatik} bir çözüm aradılar.
+3 ampirik | deney ve gözleme dayanan | İddiayı destekleyen {ampirik} veri yok.
+3 hegemonya | bir gücün başkaları üzerindeki üstünlüğü | Küresel {hegemonya} mücadelesi hız kazandı.
+3 anakronizm | bir şeyi ait olmadığı çağa yerleştirme | Filmde Romalı askerin kol saati takması bir {anakronizm}dir.
+3 metafor | bir şeyi başka bir şeyle anlatma, eğretileme | Şair yolculuğu yaşamın {metafor}u olarak kullanır.
+3 absürt | akla aykırı, saçma | Rüyasında {absürt} bir mahkemede yargılanıyordu.
+3 melankoli | nedeni belirsiz derin hüzün | Sonbahar ona hep {melankoli} verirdi.
+3 nostalji | geçmişe duyulan özlem | Eski plaklar evi {nostalji}yle dolduruyordu.
+3 popülizm | halkı seçkinlere karşı konumlayan siyaset tarzı | Kolay vaatler {popülizm}in tipik aracıdır.
+3 otantik | aslına uygun, sahici | Kasabada {otantik} bir çarşı korunmuş.
+3 kozmopolit | farklı kültürlerden insanları barındıran | İstanbul yüzyıllardır {kozmopolit} bir kenttir.
+3 entelektüel | düşünce ve kültür konularıyla yakından ilgilenen, aydın | Dönemin {entelektüel} çevresi bu kahvede toplanırdı.
+3 mizaç | doğuştan gelen huy, yaratılış | Sakin {mizaç}ı sayesinde krizi iyi yönetti.
+3 ihtiras | aşırı ve güçlü istek | İktidar {ihtiras}ı onu yalnızlaştırdı.
+3 tahakküm | zorla hükmetme, baskı altına alma | Kimsenin başkası üzerinde {tahakküm} kurmaya hakkı yok.
+3 teamül | yazılı olmayan yerleşik uygulama | Diplomatik {teamül}lere göre önce büyükelçi konuşur.
+3 icbar | zorlama, mecbur bırakma | Kimse imza atmaya {icbar} edilemez.
+3 mücerret | soyut | Adalet {mücerret} bir kavramdır.
+4 mündemiç | bir şeyin içinde bulunan, içkin | Eleştiri, bilimin doğasında {mündemiç}tir.
+4 müteakip | arkasından gelen, izleyen | Toplantıyı {müteakip} basın açıklaması yapıldı.
+4 tevil | söze görünen anlamından başka anlam verme | Sözleri o kadar açıktı ki {tevil} etmeye imkân yoktu.
+4 mugalata | yanıltmak için kurulan yanlış akıl yürütme | Söyledikleri kanıt değil, ustaca bir {mugalata}ydı.
+4 mütekâmil | olgunlaşmış, gelişmesini tamamlamış | Ustanın son dönem eserleri {mütekâmil} bir üslup taşır.
+4 temellük | mülk edinme, kendine mal etme | Başkasının fikrini {temellük} etmek hırsızlıktır.
+4 iktibas | bir metinden yapılan alıntı | Makalede uzun bir {iktibas} vardı.
+4 tahkim | sağlamlaştırma; uyuşmazlığı hakemle çözme | Şirketler davayı mahkeme yerine {tahkim} yoluyla çözdü.
+4 mefhum | kavram | Zaman {mefhum}unu yitirmiş gibiydi.
+4 müsebbip | bir olaya, özellikle kötüye yol açan kişi | Kazanın asıl {müsebbip}i hâlâ bulunamadı.
+4 inkıta | kesilme, ara verilme | Görüşmeler iki yıllık bir {inkıta}dan sonra yeniden başladı.
+4 girift | iç içe geçmiş, karmaşık | Roman son derece {girift} bir kurguya sahip.
+4 fasit daire | içinden çıkılamayan kısır döngü | Borcu borçla kapatmak bir {fasit daire}dir.
+4 mütehakkim | baskıcı, hükmetmeyi seven | {Mütehakkim} tavrı ekibi ondan uzaklaştırdı.
+4 rikkat | yürek inceliği, acıma duygusu | Yaşlı adamın hikâyesini {rikkat}le dinledi.
+4 izafi | bir başka şeye göre değişen, göreceli | Büyüklük {izafi} bir kavramdır.
+4 tenakuz | sözlerin birbirini tutmaması, çelişki | İki açıklama arasındaki {tenakuz} gözden kaçmadı.
+4 muhayyile | hayal gücü | Çocuğun geniş {muhayyile}si herkesi şaşırttı.
+4 mütecaviz | saldırgan, sınırı aşan | {Mütecaviz} bir dil tartışmayı bitirir.
+4 vuzuh | açıklık, netlik | Karmaşık konuyu büyük bir {vuzuh}la anlattı.
+4 ontolojik | varlığın kendisiyle ilgili | "Sayılar gerçekten var mı?" {ontolojik} bir sorudur.
+4 epistemoloji | bilginin ne olduğunu inceleyen felsefe dalı | "Bunu nereden biliyorum?" sorusu {epistemoloji}nin konusudur.
+4 diyalektik | karşıtların çatışmasıyla ilerleyen düşünme | Hegel tarihi {diyalektik} bir süreç olarak görür.
+4 determinizm | her olayın nedenlerle zorunlu belirlendiği görüşü | Tam bir {determinizm}de özgür iradeye yer kalır mı?
+4 ütopya | gerçekleşmesi güç ideal toplum tasarımı | Herkesin eşit olduğu bir ada {ütopya}sı yazdı.
+4 distopya | baskıcı ve karanlık bir gelecek tasarımı | Orwell'in 1984'ü en ünlü {distopya}lardandır.
+4 oligarşi | küçük bir grubun yönetimi | Birkaç ailenin elindeki yönetim fiilen {oligarşi}ye dönüştü.
+4 meritokrasi | yetenek ve başarıya göre yükselme düzeni | Torpil, {meritokrasi}nin düşmanıdır.
+4 statüko | var olan düzen, mevcut durum | Değişimden korkanlar {statüko}yu savunur.
+4 konformizm | çoğunluğa sorgulamadan uyma | Asch'in deneyleri {konformizm}i inceler.
+4 hermenötik | metinleri yorumlama kuramı ve sanatı | Kutsal metinlerin yorumu {hermenötik} geleneğini doğurdu.
+4 pastiş | bir üslubun bilerek taklit edildiği eser | Yazar, eski polisiyelere saygı niteliğinde bir {pastiş} yazmış.
+4 stoacı | acı ve hazza karşı soğukkanlı, metin | Kayıplarını {stoacı} bir dinginlikle karşıladı.
+4 hedonizm | hazzı yaşamın amacı sayan görüş | Yalnız zevk peşinde koşmak {hedonizm} diye eleştirildi.
+4 nihilizm | hiçbir değer ve anlam tanımayan görüş | Nietzsche {nihilizm}i Avrupa'nın yaklaşan krizi saydı.
+4 atıf | bir kaynağa ya da kişiye gönderme | Makale yüzlerce {atıf} aldı.
+4 mutlakiyet | hükümdarın sınırsız yetkili olduğu yönetim | Anayasa {mutlakiyet}in sonunu getirdi.
+4 vesayet | başkası adına karar verme yetkisi, koruyuculuk | Yetim çocuk amcasının {vesayet}i altındaydı.
+4 imtina | bir şeyi yapmaktan kaçınma | Soruları yanıtlamaktan {imtina} etti.
+4 sirayet | bulaşma, yayılma | Panik kısa sürede bütün salona {sirayet} etti.
+5 bedahet | kanıt istemeyecek kadar açık olma | Bütünün parçadan büyük olduğu bir {bedahet}tir.
+5 mütehassıs | uzman | Hastayı bir kalp {mütehassıs}ına yönlendirdiler.
+5 mütehassis | duygulanmış | Gösterdiğiniz ilgiden çok {mütehassis} oldum.
+5 müktesebat | edinilmiş bilgi birikimi; bir alandaki hukuk bütünü | Aday ülkeler Avrupa Birliği {müktesebat}ına uyum sağlar.
+5 tedai | bir düşüncenin başkasını akla getirmesi, çağrışım | Ihlamur kokusu onda çocukluğuna dair bir {tedai} uyandırdı.
+5 kesif | yoğun, sık | Vadiyi {kesif} bir sis kaplamıştı.
+5 lakayt | aldırışsız, saygı ve özenden uzak | {Lakayt} cevapları müşteriyi kızdırdı.
+5 mütevekkil | yazgıya boyun eğen, sonucu Tanrı'ya bırakan | Yaşlı kadının {mütevekkil} bir bekleyişi vardı.
+5 tebarüz | belirginleşip öne çıkma | Farkı kriz anında {tebarüz} etti.
+5 tahdit | sınırlama | Kullanım süresine {tahdit} getirildi.
+5 iktifa | yetinme | Kısa bir teşekkürle {iktifa} etti.
+5 mücessem | cisim kazanmış, somutlaşmış | O adam {mücessem} bir sabırdı.
+5 mütenasip | birbirine oranlı, uyumlu | Suçla {mütenasip} bir ceza verilmeli.
+5 müstehzi | alaycı | {Müstehzi} bir gülümsemeyle bizi süzdü.
+5 tecessüs | öğrenme merakı; gizli olanı araştırma | Bitmeyen {tecessüs}ü onu bilime götürdü.
+5 mütehammil | dayanıklı, katlanabilen | Bu ağaç kuraklığa {mütehammil}dir.
+5 galatımeşhur | yanlış olduğu halde yaygınlaşıp kabul görmüş söz | Doğrusu bilinse de herkes öyle kullandığı için bu söz {galatımeşhur} sayılır.
+5 mürekkep | birleşik; bir şeylerden oluşmuş | Heyet beş üyeden {mürekkep}ti.
+5 selis | akıcı (söz, yazı) | {Selis} Türkçesiyle okuru sıkmadan sürükler.
+5 veciz | az sözle çok şey anlatan | Durumu {veciz} bir cümleyle özetledi.
+5 hodbin | bencil | {Hodbin} bir insan dostluğun yükünü taşıyamaz.
+5 diğerkâm | başkalarını düşünen, özgeci | {Diğerkâm} hemşire tatilinden vazgeçip hastaların yanında kaldı.
+5 nevzuhur | yeni ortaya çıkmış, türedi | Bu {nevzuhur} moda birkaç ay sonra unutuldu.
+5 kadim | çok eski, başlangıcı bilinmeyen | Mezopotamya {kadim} uygarlıkların yurdudur.
+5 aforizma | düşünceyi keskin biçimde anlatan özdeyiş | Nietzsche birçok kitabını {aforizma}larla yazdı.
+5 totoloji | aynı şeyi başka sözcükle yineleyen boş ifade | "Yağmur yağıyorsa yağıyordur" bir {totoloji}dir.
+5 ad hominem | savı değil, söyleyen kişiyi hedef alan safsata | "Sen ne anlarsın ki?" demek tipik bir {ad hominem}dir.
+5 solipsizm | yalnızca kendi zihninin var olduğu düşüncesi | {Solipsizm}e göre senin varlığından bile emin olamam.
+5 fenomenoloji | deneyimin bilince göründüğü halini inceleyen felsefe | Husserl {fenomenoloji}nin kurucusudur.
+5 hamartia | tragedyada kahramanı yıkıma götüren yanılgı | Oidipus'un {hamartia}sı bilmeden işlediği suçtur.
+5 palimpsest | silinip üzerine yeniden yazılmış, katmanlı metin | İstanbul, her çağın iz bıraktığı bir {palimpsest} gibidir.
+5 zeitgeist | bir çağın düşünce ve duygu iklimi | Bu şarkı 68'in {zeitgeist}ını taşır.
+5 serendipite | aramadığın güzel bir şeyi şans eseri bulma | Penisilinin keşfi bir {serendipite} örneğidir.
+5 hibris | tanrılara meydan okuyan aşırı kibir | Tragedyada {hibris} cezasız kalmaz.
+5 eklektik | farklı kaynaklardan seçip birleştiren | Evinde barok koltukla modern lambayı buluşturan {eklektik} bir zevk vardı.
+5 kinik | insanların iyi niyetine inanmayan, alaycı | Siyaset konusunda giderek {kinik} biri oldu.
+5 heterodoks | yerleşik öğretiye aykırı | {Heterodoks} iktisatçılar bu politikayı savundu.
+5 reifikasyon | insan ilişkisini ya da soyut kavramı nesne gibi görme, şeyleştirme | Lukács {reifikasyon} kavramını kapitalizm eleştirisinde kullanır.
+5 emperatif | buyruk, kesin zorunluluk | Kant ahlakı kategorik bir {emperatif}e dayandırır.
+5 aporia | çözümü bulunamayan düşünce çıkmazı | Platon'un erken diyalogları çoğu kez bir {aporia} ile biter.

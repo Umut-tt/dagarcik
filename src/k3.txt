@@ -1,0 +1,132 @@
+# sanat
+! 1 Mona Lisa'yı kim yaptı? | Leonardo da Vinci | Michelangelo | Raffaello | Botticelli
+! 2 "Yıldızlı Gece" tablosu kimindir? | Vincent van Gogh | Claude Monet | Paul Cézanne | Edvard Munch
+! 3 "Guernica" hangi ressamın eseridir? | Pablo Picasso | Salvador Dalí | Joan Miró | Francisco Goya
+! 4 Işık-gölge karşıtlığını dramatik biçimde kullanmasıyla ünlü İtalyan ressam kimdir? | Caravaggio | Tiziano | Giotto | Canaletto
+! 5 "Çeşme" adlı pisuvarı 1917'de sanat yapıtı olarak sunan kimdir? | Marcel Duchamp | Andy Warhol | Man Ray | René Magritte
+@1 Rönesans'ın üç devi
+15. yüzyılda Floransa'da, Medici ailesi gibi bankerlerin desteğiyle sanat yeniden Antik Çağ'a ve insana yöneldi. Leonardo da Vinci Mona Lisa ile Son Akşam Yemeği'ni yaptı; anatomi ve makine çizimleriyle çağını aştı. Michelangelo kendini önce heykeltıraş sayıyordu: Davut heykelini 20'li yaşlarında yonttu, sonra Sistina Şapeli'nin tavanını dört yılda boyadı. Raffaello Atina Okulu freskinde Platon ile Aristoteles'i yan yana gösterdi. Rönesans "yeniden doğuş" demektir.
+> Leonardo Mona Lisa, Michelangelo Davut ve Sistina, Raffaello Atina Okulu.
+? Sistina Şapeli'nin tavanını kim boyadı? | Michelangelo | Leonardo da Vinci | Raffaello | Donatello | Tavanın en ünlü sahnesi Âdem'in Yaratılışı'dır.
+? Rönesans sanatının büyük koruyucusu Medici ailesi hangi kentliydi? | Floransa | Venedik | Roma | Napoli | Servetlerini bankacılıktan kazandılar.
+? "Rönesans" ne demektir? | Yeniden doğuş | Aydınlık çağ | Büyük usta | Özgür sanat | Antik Yunan ve Roma mirasının yeniden keşfini anlatır.
+@1 İzlenimcilik: ışığı yakalamak
+1874'te Paris'te bir grup ressam, resmi Salon'un geri çevirdiği türden tabloları kendi sergisinde gösterdi. Bir eleştirmen, Monet'nin İzlenim: Gün Doğumu tablosundan yola çıkıp onlara alayla "izlenimci" dedi; ad yapıştı. Monet, Renoir, Degas ve Morisot stüdyodan çıkıp değişen ışığı hızlı fırça vuruşlarıyla yakalamaya çalıştı. Tüpte satılan boya açık havada çalışmayı kolaylaştırdı. Van Gogh, Gauguin ve Cézanne ise bir adım öteye geçti; onlara post-izlenimci denir.
+> İzlenimcilik nesneyi değil, o anki ışığı resmeder.
+? Akıma adını veren tablo kimindir? | Claude Monet | Auguste Renoir | Edgar Degas | Édouard Manet | Manet onlara esin verdi ama sergilerine katılmadı.
+? Balerin resimleriyle tanınan ressam hangisidir? | Edgar Degas | Paul Gauguin | Paul Cézanne | Georges Seurat | Seurat ise noktacılıkla tanınır.
+? Hangi yenilik açık havada resmi kolaylaştırdı? | Tüpte boya | Akrilik boya | Dijital tablet | Yağlı tuvalin bulunması | Renoir, tüp boya olmasa izlenimciliğin de olmayacağını söylemişti.
+@2 Barok: tiyatro gibi resim
+17. yüzyılda Katolik Kilisesi, Protestanlığa karşı duyguları sarsan bir sanat istedi. Barok hareketi, karşıtlığı ve ihtişamı sevdi. Caravaggio azizleri kirli ayaklı sıradan insanlar gibi çizdi, sahneyi karanlıktan fışkıran ışıkla kurdu. Bernini mermeri ete çevirdi. Protestan Hollanda'da ise alıcı kilise değil tüccardı: Rembrandt Gece Devriyesi'ni ve kendini yaşlandıkça anlatan otoportreleri, Vermeer İnci Küpeli Kız'ı yaptı. Artemisia Gentileschi güçlü kadın sahneleriyle dönemin büyük adlarındandı.
+> Barok: ışık-gölge, hareket ve duygu.
+? "İnci Küpeli Kız" kimin eseridir? | Vermeer | Rembrandt | Rubens | Frans Hals | Vermeer'den günümüze yalnızca 35 kadar tablo kaldı.
+? Keskin ışık-gölge karşıtlığına ne denir? | Chiaroscuro | Fresk | Perspektif | Kolaj | İtalyanca açık-koyu demektir.
+? Hollanda'da Barok resmin başlıca alıcısı kimdi? | Zengin tüccarlar | Papalık | Osmanlı sarayı | Köylüler | Bu yüzden portre, manzara ve ev içi sahneleri çoğaldı.
+@2 Mimari üslupları ayırt etmek
+Bir yapıyı sütunundan ve kemerinden tanıyabilirsin. Yunan tapınağında Dor sütunu sade, İyon kıvrımlı, Korint yapraklı başlıklıdır. Roma yuvarlak kemeri, kubbeyi ve betonu geliştirdi; Pantheon'un donatısız beton kubbesi hâlâ alanının en büyüğüdür. Gotik katedralde sivri kemer, uçan payanda ve vitray vardır; duvar incelir, ışık girer. Ayasofya (537) kare plan üzerine dev kubbeyi pandantif denen üçgen geçişlerle oturttu. Modern mimarlıkta Bauhaus süsü attı, işlevi öne aldı.
+> Dor sade, İyon kıvrımlı, Korint yapraklı; Gotik sivri kemerdir.
+? Akantus yapraklı sütun başlığı hangi düzene aittir? | Korint | Dor | İyon | Toskana | Korint, üç Yunan düzeninin en süslüsüdür.
+? Uçan payanda hangi üslubun imzasıdır? | Gotik | Barok | Romanesk | Neoklasik | Yükü dışarı alır, duvarda büyük pencerelere yer açar.
+? Ayasofya'da kubbeyi kare plana bağlayan öğe hangisidir? | Pandantif | Tromp | Minare | Revak | Tromp aynı sorunun başka bir çözümüdür.
+@3 Kübizm ve parçalanan bakış
+Picasso ile Braque 1907-1914 arasında nesneyi tek noktadan değil, aynı anda birkaç açıdan gösterdi; buna kübizm denir. Yolu Cézanne açmıştı. Picasso'nun Avignonlu Kızlar'ı (1907) Afrika masklarından ve İber heykelinden etkilendi. Guernica (1937), Nazi Almanyası ile Faşist İtalya uçaklarının bombaladığı Bask kasabasını siyah-beyaz bir çığlığa çevirdi. Aynı yıllarda Matisse ve fovistler rengi özgürleştirdi, Kandinski nesneyi tümüyle bırakıp soyuta geçti, Mondrian resmi çizgi ve ana renklere indirdi.
+> Kübizm: bir nesne, aynı anda birçok bakış.
+? Kübizmi Picasso ile birlikte geliştiren ressam kimdir? | Georges Braque | Henri Matisse | Piet Mondrian | Paul Klee | Tabloları bir dönem birbirinden ayırt edilemeyecek kadar benzerdi.
+? Guernica hangi savaşla ilgilidir? | İspanya İç Savaşı | Birinci Dünya Savaşı | Fransız Devrimi | Kore Savaşı | Bugün Madrid'deki Reina Sofía Müzesi'ndedir.
+? Kırmızı, sarı ve mavi dikdörtgenleriyle tanınan ressam kimdir? | Piet Mondrian | Vasili Kandinski | Kazimir Maleviç | Mark Rothko | Maleviç'in simge eseri Siyah Kare'dir.
+@3 Türk resminin hikâyesi
+Osmanlı'da resim uzun süre kitap içindeydi: Nakkaş Osman ve Levnî minyatürün büyük ustalarıdır. Minyatürde gölge ve tek noktalı perspektif yoktur; büyüklük öneme göre değişebilir. Osman Hamdi Bey (1842-1910) Batı tarzı figürlü resmi yerleştirdi, arkeoloji müzesini yönetti ve Sanayi-i Nefise Mektebi'ni kurdu. Kaplumbağa Terbiyecisi, sabır isteyen toplumsal değişimin alegorisi diye yorumlanır. Sonra İbrahim Çallı kuşağı ışığı, Fikret Muallâ Paris'i, Abidin Dino ve Fahrelnissa Zeid yeni dilleri getirdi.
+> Osman Hamdi hem ressam hem müzeci hem eğitimciydi.
+? "Kaplumbağa Terbiyecisi" kimin eseridir? | Osman Hamdi Bey | Şeker Ahmed Paşa | İbrahim Çallı | Hoca Ali Rıza | 1906 tarihli tablo Pera Müzesi'ndedir.
+? Lale Devri'nin ünlü minyatür ustası kimdir? | Levnî | Nakkaş Osman | Matrakçı Nasuh | Nigârî | Surnâme-i Vehbî'nin minyatürleri onundur.
+? Osman Hamdi'nin kurduğu sanat okulu bugün hangi üniversitedir? | Mimar Sinan Güzel Sanatlar | Marmara | İstanbul Teknik | Boğaziçi | Sanayi-i Nefise Mektebi 1883'te öğretime başladı.
+@4 Duchamp'tan sonra sanat nedir?
+1917'de Marcel Duchamp bir pisuvarı ters çevirip "R. Mutt" diye imzaladı ve Çeşme adıyla sergiye gönderdi. Reddedildi, ama soru kaldı: Sanatı sanat yapan el becerisi mi, seçim ve bağlam mı? Bu tür hazır nesnelere ready-made denir. Sürrealistler bilinçdışına yöneldi; Magritte pipo resminin altına "Bu bir pipo değildir" yazdı, çünkü o yalnızca bir resimdi. 1960'larda Warhol çorba kutularıyla seri üretimi sanata soktu. Kavramsal sanatta fikir, nesnenin önüne geçer.
+> Duchamp soruyu "güzel mi?"den "sanat nedir?"e çevirdi.
+? "Bu bir pipo değildir" yazılı resim kimindir? | René Magritte | Salvador Dalí | Max Ernst | Giorgio de Chirico | Eserin adı İmgelerin İhaneti'dir.
+? Ready-made ne demektir? | Sanat olarak sunulan hazır nesne | Hızlı yapılmış tablo | Sipariş heykel | Taklit eser | Seçme eyleminin kendisi yaratıcı edim sayılır.
+? Kavramsal sanatta öncelik nedir? | Fikir | Teknik ustalık | Renk uyumu | Malzemenin değeri | Sol LeWitt'e göre fikir, sanatı yapan makineye dönüşür.
+@4 Soyut dışavurumculuk ve sanat başkenti
+İkinci Dünya Savaşı'ndan sonra sanatın merkezi Paris'ten New York'a kaydı. Jackson Pollock tuvali yere serip boyayı damlattı; resim bir eylemin izi oldu. Mark Rothko dev renk alanlarıyla neredeyse dinsel bir duygu aradı. Eleştirmen Clement Greenberg, resmin kendi öz niteliğine, yani düzlüğe dönmesini savundu. Soğuk Savaş'ta CIA, dolaylı yollarla bu sanatı Amerikan özgürlüğünün vitrini olarak destekledi. Ardından gelen pop ve minimalizm, bu yoğun duygusallığa tepkiydi.
+> Pollock eylem, Rothko renk alanı; merkez artık New York.
+? Boyayı yere serili tuvale damlatan ressam kimdir? | Jackson Pollock | Mark Rothko | Willem de Kooning | Franz Kline | Bu yönteme aksiyon resmi denir.
+? Resmin özünü "düzlükte" bulan eleştirmen kimdir? | Clement Greenberg | John Berger | Susan Sontag | Ernst Gombrich | John Berger ise Görme Biçimleri'nin yazarıdır.
+? 1945'ten sonra sanat merkezi hangi kente kaydı? | New York | Londra | Berlin | Roma | Avrupa'dan kaçan sanatçılar da bunda etkili oldu.
+@5 Görme biçimleri: imgeye eleştirel bakmak
+John Berger'ın Görme Biçimleri (1972) şunu savunur: Bakışımız bildiklerimizle biçimlenir. Avrupa nü geleneğinde "erkekler eyler, kadınlar görünür"; kadın, seyredildiğini bilerek resmedilir. Walter Benjamin 1935'te, yapıtın teknikle çoğaltılınca "aura"sını, yani biricik burada-şimdiliğini yitirdiğini yazmıştı. Susan Sontag fotoğrafın acıyı hem gösterip hem uyuşturabileceğini tartıştı. Linda Nochlin 1971'de "Neden hiç büyük kadın sanatçı olmadı?" diye sorup yanıtı yetenekte değil, akademiye alınmayan kadınları dışlayan kurumlarda buldu.
+> İmge masum değildir: Kim bakıyor, kime göre, hangi kurumun içinden?
+? "Aura" kavramı kime aittir? | Walter Benjamin | Theodor Adorno | John Berger | Erwin Panofsky | Kavram, teknikle yeniden üretim üzerine ünlü denemesindedir.
+? Nochlin'in sorusuna verdiği yanıt neye dayanır? | Kurumsal engellere | Doğuştan yeteneğe | Malzeme eksikliğine | Rastlantıya | Kadınlar uzun süre canlı modelden çalışma derslerine alınmadı.
+? Berger'ın kitabının ana savı nedir? | Görmek bildiklerimizden etkilenir | Fotoğraf resmi öldürdü | Sanat yalnız uzmanlar içindir | Güzellik ölçülebilir | Kitap bir BBC dizisinden doğdu.
+@5 Bauhaus'tan bugüne mimarlık tartışması
+Walter Gropius 1919'da Weimar'da Bauhaus'u kurdu: Sanat, zanaat ve sanayi birleşecekti. Naziler okulu 1933'te kapanmaya zorladı, hocaları ABD'ye dağıldı. "Biçim işlevi izler" sözü Louis Sullivan'ın, "Az çoktur" Mies van der Rohe ile özdeşleşmiştir. Robert Venturi buna "Az sıkıcıdır" diye yanıt vererek postmodernizmi başlattı. Le Corbusier evi "içinde yaşanan makine" saydı. Zaha Hadid akışkan biçimleriyle 2004'te Pritzker alan ilk kadın oldu. Turgut Cansever ise yerel mirasla modern dili buluşturup üç kez Ağa Han Ödülü aldı.
+> Sullivan: işlev. Mies: az çoktur. Venturi: az sıkıcıdır.
+? "Az çoktur" sözü kiminle özdeşleşmiştir? | Mies van der Rohe | Frank Gehry | Antoni Gaudí | Zaha Hadid | Barselona Pavyonu bu yaklaşımın simgesidir.
+? Pritzker Ödülü'nü alan ilk kadın mimar kimdir? | Zaha Hadid | Kazuyo Sejima | Denise Scott Brown | Lina Bo Bardi | Irak asıllı İngiliz mimar ödülü 2004'te aldı.
+? Bauhaus'un kurucusu kimdir? | Walter Gropius | Le Corbusier | Adolf Loos | Louis Kahn | Adolf Loos "Süsleme ve Suç" yazısıyla tanınır.
+# sahne
+! 1 Dokuzuncu Senfoni'yi işitme yetisini yitirmişken besteleyen kimdir? | Beethoven | Mozart | Bach | Chopin
+! 2 "Yol" filmiyle Altın Palmiye kazanan sinemacı kimdir? | Yılmaz Güney | Metin Erksan | Zeki Demirkubuz | Ömer Lütfi Akad
+! 3 Kemanın dört teli kalından inceye nasıl akort edilir? | Sol, Re, La, Mi | Mi, La, Re, Sol | Do, Sol, Re, La | Re, Sol, Do, Fa
+! 4 "Yurttaş Kane"in yönetmeni kimdir? | Orson Welles | Alfred Hitchcock | Billy Wilder | John Ford
+! 5 On iki ton tekniğini geliştiren besteci kimdir? | Arnold Schönberg | Claude Debussy | Igor Stravinski | Gustav Mahler
+@1 Klasik müziğe giriş
+Batı sanat müziği dönemlere ayrılır. Barokta Bach ve Vivaldi vardır; Dört Mevsim Vivaldi'nindir. Klasik dönemde Haydn ve Mozart dengeyi aradı. Mozart 35 yaşında öldü ama 600'den fazla eser bıraktı. Beethoven klasikle romantik arasında köprüdür; Dokuzuncu Senfoni'yi neredeyse tümüyle sağırken yazdı. Son bölümü "Neşeye Övgü" bugün Avrupa Birliği marşıdır. Romantik dönemde Chopin piyanoyu, Çaykovski Kuğu Gölü gibi baleleri zirveye taşıdı. Senfoni genellikle dört bölümlü büyük orkestra eseridir.
+> Bach barok, Mozart klasik, Beethoven köprü, Chopin romantik.
+? Avrupa Birliği marşı hangi besteciden alınmıştır? | Beethoven | Mozart | Verdi | Händel | Dokuzuncu Senfoni'nin son bölümündeki temadır.
+? "Dört Mevsim" kimin eseridir? | Vivaldi | Bach | Haydn | Çaykovski | Dört keman konçertosundan oluşur.
+? Chopin en çok hangi çalgı için yazdı? | Piyano | Keman | Flüt | Çello | Polonyalı besteci yaşamının çoğunu Paris'te geçirdi.
+@1 Sporun ortak dili
+Antik olimpiyatlar geleneğe göre MÖ 776'da Olympia'da başladı; modern oyunları Pierre de Coubertin 1896'da Atina'da canlandırdı. Beş halka, beş kıtanın birliğini simgeler. İlk FIFA Dünya Kupası 1930'da Uruguay'da oynandı ve ev sahibi kazandı; en çok kupa beşle Brezilya'nındır. Maraton 42,195 kilometredir ve adını haberci Pheidippides efsanesinden alır. Teniste dört büyük turnuva Avustralya Açık, Roland Garros, Wimbledon ve ABD Açık'tır. Naim Süleymanoğlu üç olimpiyat altınıyla halterin efsanesidir.
+> 1896 Atina, 1930 Uruguay, 42,195 km.
+? İlk FIFA Dünya Kupası'nı hangi ülke kazandı? | Uruguay | Brezilya | İtalya | Arjantin | Finalde Arjantin'i 4-2 yendi.
+? Çim kortta oynanan büyük tenis turnuvası hangisidir? | Wimbledon | Roland Garros | ABD Açık | Avustralya Açık | Roland Garros toprak, diğer ikisi sert kortta oynanır.
+? Modern olimpiyatların kurucusu kimdir? | Pierre de Coubertin | Jules Rimet | Avery Brundage | Jesse Owens | Jules Rimet, Dünya Kupası'nın fikir babasıdır.
+@2 Türk müziğinin damarları
+Türk halk müziği usta çırak ilişkisiyle ve bağlamayla taşınır; bozkırın sesi Neşet Ertaş, babası Muharrem Ertaş'ın Abdal geleneğini sürdürdü. Klasik Türk müziği makamlarla kurulur: hicaz, rast, uşşak gibi. Itrî ve Dede Efendi en büyük bestecilerdendir. Makamlarda Batı'daki yarım sesten küçük aralıklar da kullanılır. Cumhuriyet döneminde Türk Beşleri (Saygun, Erkin, Rey, Alnar, Akses) yerel ezgileri Batı orkestrasıyla buluşturdu. 1960'ların Anadolu rock'ı da Barış Manço ve Cem Karaca ile benzer bir köprü kurdu.
+> Bağlama halkın, makam sarayın, Türk Beşleri sentezin sesi.
+? "Yunus Emre Oratoryosu" kimin eseridir? | Ahmed Adnan Saygun | Cemal Reşit Rey | Ulvi Cemal Erkin | Necil Kazım Akses | Rey Onuncu Yıl Marşı'nın, Erkin Köçekçe'nin bestecisidir.
+? Hangisi bir Türk müziği makamıdır? | Hicaz | Sonat | Semah | Halay | Semah ritüel bir dönüş, halay bir halk dansıdır.
+? "Bozkırın Tezenesi" diye anılan sanatçı kimdir? | Neşet Ertaş | Âşık Veysel | Ruhi Su | Musa Eroğlu | Tezene, bağlama çalmaya yarayan mızraptır.
+@2 Sinemanın doğuşu
+Lumière kardeşler 1895'te Paris'te ilk ücretli gösterimi yaptı. Sihirbaz Georges Méliès, Ay'a Yolculuk (1902) ile sinemanın düş kurabileceğini gösterdi. Sessiz dönemin dehası Charlie Chaplin, Modern Zamanlar'da makineye dönüşen işçiyi hicvetti. 1927'de Caz Şarkıcısı sesli filmi yaygınlaştırdı. Sovyet yönetmen Eisenstein, Potemkin Zırhlısı'nda kurgunun gücünü kanıtladı: Art arda gelen iki görüntü, ikisinde de olmayan üçüncü bir anlam doğurur. Kuleşov deneyi de aynı yüzün bağlama göre farklı algılandığını gösterir.
+> Sinemanın dili kurgudur: iki görüntü yan yana gelince yeni anlam doğar.
+? Kuleşov etkisi neyi gösterir? | Anlamın görüntülerin sırasından doğduğunu | Sesin görüntüden önemli olduğunu | Rengin duyguyu bozduğunu | Kameranın hareketsiz kalması gerektiğini | Aynı ifadesiz yüz, çorbadan sonra aç, tabuttan sonra üzgün görünür.
+? "Potemkin Zırhlısı"nın yönetmeni kimdir? | Sergey Eisenstein | Fritz Lang | Buster Keaton | F. W. Murnau | Odessa Merdivenleri sahnesi defalarca taklit edildi.
+? "Ay'a Yolculuk"un yaratıcısı kimdir? | Georges Méliès | Louis Lumière | Thomas Edison | D. W. Griffith | Hileli çekimin öncüsü kabul edilir.
+@3 Büyük yönetmenleri tanımak
+Alfred Hitchcock gerilimi şöyle anlatır: Masanın altındaki bomba patlarsa şaşırırsın, ama bombayı baştan bilirsen gerilirsin. Akira Kurosawa'nın Yedi Samuray'ı kovboy filmlerine kalıp oldu, Rashomon'u aynı olayı çelişen tanıklardan anlattı. Ingmar Bergman ölüm ve inancı, Andrey Tarkovski zamanı ve belleği işledi. Stanley Kubrick her filmde başka bir türü yeniden kurdu. Fransız Yeni Dalga'da Godard ve Truffaut kurallı stüdyo sinemasını kırdı. "Auteur" kuramı, yönetmeni filmin asıl yazarı sayar.
+> Sürpriz bir andır; gerilim, seyircinin önceden bilmesidir.
+? "Rashomon etkisi" ne demektir? | Aynı olayın çelişen tanıklıklarla anlatılması | Filmin sondan başa akması | Sessiz oyunculuk | Tek planda çekim | Terim bugün hukuk ve psikolojide de kullanılır.
+? "Ayna" ve "Stalker" filmlerinin yönetmeni kimdir? | Andrey Tarkovski | Ingmar Bergman | Federico Fellini | Krzysztof Kieślowski | Kitabı Mühürlenmiş Zaman adını taşır.
+? Auteur kuramı kimi filmin yazarı sayar? | Yönetmeni | Senaristi | Yapımcıyı | Başrol oyuncusunu | Kuram Cahiers du Cinéma dergisi çevresinde gelişti.
+@3 Türk sinemasında dönüm noktaları
+Metin Erksan'ın Susuz Yaz'ı 1964'te Berlin'de Altın Ayı aldı. Lütfi Akad göç üçlemesinde (Gelin, Düğün, Diyet) köyden kente gelen aileyi anlattı. Yılmaz Güney'in cezaevinden yönlendirdiği, Şerif Gören'in çektiği Yol, 1982'de Cannes'da Altın Palmiye'yi paylaştı. Yeşilçam 1970'lerde yılda yaklaşık 300 filme kadar çıktı, sonra televizyon ve videoyla çöktü. 1990'lardan sonra Zeki Demirkubuz ve Nuri Bilge Ceylan'la bağımsız sinema yükseldi; Ceylan Kış Uykusu ile 2014'te Altın Palmiye kazandı.
+> Susuz Yaz Berlin, Yol ve Kış Uykusu Cannes.
+? "Kış Uykusu" ile Altın Palmiye alan yönetmen kimdir? | Nuri Bilge Ceylan | Zeki Demirkubuz | Semih Kaplanoğlu | Fatih Akın | Kaplanoğlu Bal ile 2010'da, Akın Duvara Karşı ile 2004'te Altın Ayı aldı.
+? "Susuz Yaz"ın yönetmeni kimdir? | Metin Erksan | Lütfi Akad | Atıf Yılmaz | Halit Refiğ | Film Necati Cumalı'nın öyküsünden uyarlandı.
+? "Yol" filmini sahada kim çekti? | Şerif Gören | Yılmaz Güney | Ali Özgentürk | Tunç Okan | Güney senaryoyu yazdı ve cezaevinden ayrıntılı yönerge verdi.
+@4 Caz ve 20. yüzyılın müziği
+Caz, 20. yüzyılın başında New Orleans'ta, Afrika kökenli Amerikalıların blues, ragtime ve bando geleneklerinden doğdu. Özü doğaçlama ve swing'dir. Louis Armstrong solisti öne çıkardı, Duke Ellington orkestrayı çalgı gibi kullandı. 1940'larda Charlie Parker ve Dizzy Gillespie hızlı ve karmaşık bebop'u yarattı. Miles Davis'in Kind of Blue'su (1959) az akorla çok alan açan modal cazın doruğudur. Dave Brubeck'in "Blue Rondo à la Turk"ü, İstanbul sokaklarında duyduğu 9/8'lik ritimden esinlenir.
+> Armstrong solo, Parker bebop, Davis modal caz.
+? "Kind of Blue" albümü kimindir? | Miles Davis | John Coltrane | Thelonious Monk | Dave Brubeck | Coltrane bu albümde saksofon çalar.
+? Bebop'un öncülerinden biri kimdir? | Charlie Parker | Louis Armstrong | Glenn Miller | Benny Goodman | Dans müziğinden çok dinleme müziğiydi.
+? Brubeck'in Türk ritminden esinlenen parçası kaç zamanlıdır? | 9/8 | 5/4 | 3/4 | 7/8 | Aynı albümdeki Take Five ise 5/4'lüktür.
+@4 Opera: müzikle tiyatro
+Opera 1600 dolaylarında Floransa'da, Yunan tragedyasını canlandırma isteğiyle doğdu. Monteverdi'nin Orfeo'su ilk büyük örnektir. Arya kahramanın duygusunu, resitatif olayı ilerletir. Libretto sözlü metindir. Mozart Saraydan Kız Kaçırma'da Osmanlı'ya duyulan merakı, Mehter etkisindeki alla turca renkleriyle işledi. Verdi (Aida, La Traviata) ile Puccini (Tosca, Madama Butterfly) İtalyan operasının doruklarıdır. Wagner ise her karaktere bir müzik motifi, yani leitmotif verdi; bugünün film müziği bu fikri sürdürür.
+> Arya duygu, resitatif olay, leitmotif karakterin müzik imzası.
+? Leitmotif nedir? | Karakter veya fikre bağlı müzik motifi | Operanın sözlü metni | Perde arası | Orkestra şefinin çubuğu | Yıldız Savaşları'ndaki Darth Vader teması iyi bir örnektir.
+? "Madama Butterfly" kimin operasıdır? | Puccini | Verdi | Rossini | Bizet | Bizet'nin ünlü operası Carmen'dir.
+? Libretto nedir? | Operanın metni | Solo şarkı | Dans bölümü | Giriş müziği | Giriş müziğine uvertür denir.
+@5 Tonalitenin çözülüşü
+Yüzyıllar boyunca Batı müziği bir ana tona dönme beklentisi üzerine kuruldu. Wagner'in Tristan akoru bu dönüşü sürekli erteledi. Debussy tam ton dizileriyle bulanık renkler yarattı. Stravinski'nin Bahar Ayini, 1913'teki ilk gecesinde ritmi ve koreografisiyle salonda kargaşa çıkardı. Schönberg 1920'lerde on iki sesi eşit sayan diziselliği geliştirdi. John Cage'in 4'33''ünde ise icracı hiç çalmaz; müzik, salonun kendi sesleridir. Steve Reich ve Philip Glass yalın tekrarlara dayanan minimalizmle yeniden geniş dinleyiciye ulaştı.
+> Wagner erteledi, Schönberg eşitledi, Cage susturdu, Reich tekrarladı.
+? 4'33'' adlı eserin dinleyiciye sunduğu şey nedir? | Ortamın kendi sesleri | Tek bir nota | Kuş kaydı | On iki tonlu dizi | Cage mutlak sessizliğin olmadığını göstermek istiyordu.
+? 1913'teki ilk gösterimi kargaşaya yol açan eser hangisidir? | Bahar Ayini | Ateş Kuşu | Bolero | Kuğu Gölü | Koreografi Nijinski'ye aitti.
+? Minimalist müzikle özdeşleşen besteci hangisidir? | Philip Glass | Pierre Boulez | Karlheinz Stockhausen | Alban Berg | Berg, Schönberg'in öğrencisiydi.
+@5 Tiyatronun büyük soruları
+Aristoteles Poetika'da tragedyanın korku ve acıma yoluyla katharsis, yani arınma sağladığını yazdı. Stanislavski oyuncudan role içeriden inanmasını istedi. Bertolt Brecht ise tersini savundu: Epik tiyatroda seyirci kendini kaptırmamalı, düşünmelidir; bunun için şarkılar, yazılar ve seyirciye doğrudan sesleniş kullandı. Samuel Beckett'in Godot'yu Beklerken'inde hiçbir şey olmaz ve bekleyiş oyunun kendisidir. Haldun Taner, Keşanlı Ali Destanı'nda epik tiyatroyu ortaoyunu geleneğiyle birleştirdi. Ortaoyununda Kavuklu ile Pişekâr, Karagöz ile Hacivat'ın canlı karşılığıdır.
+> Stanislavski inandırır, Brecht uyandırır, Beckett bekletir.
+? Brecht'in yabancılaştırma etkisinin amacı nedir? | Seyirciyi eleştirel düşünmeye itmek | Seyirciyi ağlatmak | Oyunu kısaltmak | Oyuncuyu gizlemek | Olayın değişebilir olduğunu göstermeyi amaçlar.
+? "Keşanlı Ali Destanı"nın yazarı kimdir? | Haldun Taner | Güngör Dilmen | Turgut Özakman | Orhan Asena | Türk epik tiyatrosunun öncü oyunudur.
+? Katharsis ne demektir? | Duygusal arınma | Kahramanın hatası | Sahne düzeni | Koro şarkısı | Kahramanın yıkımını getiren yanılgıya hamartia denir.

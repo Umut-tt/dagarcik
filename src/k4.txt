@@ -1,0 +1,264 @@
+# dusunce
+! 1 "Düşünüyorum, öyleyse varım" sözü kimindir? | Descartes | Sokrates | Kant | Nietzsche
+! 2 Platon'un öğretmeni kimdir? | Sokrates | Aristoteles | Pisagor | Epikuros
+! 3 Koşullu refleksi köpeklerle gösteren bilim insanı kimdir? | Pavlov | Freud | Skinner | Piaget
+! 4 "Cehalet peçesi" düşünce deneyi kimindir? | John Rawls | Robert Nozick | Karl Popper | Thomas Hobbes
+! 5 "Dilimin sınırları dünyamın sınırlarıdır" sözü kimindir? | Wittgenstein | Heidegger | Husserl | Russell
+@1 Üç büyük Yunan
+Sokrates hiçbir şey yazmadı; Atina sokaklarında sorular sorarak insanlara bildiklerini sandıkları şeyi bilmediklerini gösterdi. MÖ 399'da gençleri yoldan çıkarmak ve tanrılara saygısızlıkla suçlanıp baldıran zehri içti. Öğrencisi Platon, gördüğümüz dünyanın gerçek "idea"ların gölgesi olduğunu savundu; mağara benzetmesi bunu anlatır. Onun öğrencisi Aristoteles ise bakışını bu dünyaya çevirdi: mantığı kurdu, canlıları sınıflandırdı, erdemi iki aşırılığın ortası saydı. Cesaret, korkaklık ile gözü karalığın ortasıdır.
+> Sokrates sordu, Platon idealara, Aristoteles bu dünyaya baktı.
+? Mağara benzetmesi kime aittir? | Platon | Aristoteles | Sokrates | Diyojen | Devlet adlı eserinde anlatılır.
+? Aristoteles'e göre erdem nedir? | İki aşırılığın ortası | Mutlak itaat | Hazdan kaçmak | Bilgisizliği kabul etmek | Cömertlik de cimrilik ile savurganlığın ortasıdır.
+? Sokrates'in düşüncelerini büyük ölçüde kimden öğreniriz? | Platon'dan | Kendi kitaplarından | Homeros'tan | Herodot'tan | Kendisi yazılı eser bırakmadı.
+@1 Zihnin kısa yolları
+Beynimiz hızlı karar vermek için kestirmeler kullanır; bunlar bazen yanıltır. Doğrulama yanlılığı, inandığımızı destekleyen kanıtı arayıp tersini görmezden gelmektir. Çapa etkisinde ilk duyduğumuz sayı tahminimizi çeker: Etikette "1000 yerine 600" yazması bundandır. Bulunabilirlik, kolay hatırlananı sık sanmaktır; uçak kazası haberleri bu yüzden araba yolculuğundan daha çok korkutur. Batık maliyet, sırf para verdik diye kötü filmi sonuna kadar izlemektir. Daniel Kahneman hızlı düşünmeye Sistem 1, yavaş ve çabalı düşünmeye Sistem 2 der.
+> Karar vermeden önce sor: Beni yanlışlayacak kanıt ne olurdu?
+? Yalnız kendi görüşünü destekleyen haberleri okumak hangi yanlılıktır? | Doğrulama yanlılığı | Çapa etkisi | Batık maliyet | Halo etkisi | Çare, karşı görüşün en güçlü halini aramaktır.
+? "Bu kadar emek verdim, bırakamam" düşüncesi hangi yanılgıdır? | Batık maliyet | Çapa etkisi | Bulunabilirlik | Plasebo | Geri gelmeyecek harcama, gelecek kararı belirlememelidir.
+? Kahneman'ın yavaş ve çabalı düşünme sistemi hangisidir? | Sistem 2 | Sistem 1 | Sistem 0 | Sistem 3 | "17 x 24 kaç eder?" sorusunda Sistem 2 devreye girer.
+@2 Mutluluk üzerine eski öğütler
+Helenistik çağda felsefe bir yaşama sanatıydı. Epikuros mutluluğu hazda buldu, ama hazdan kastı ziyafet değil, acısızlık ve ruh dinginliğiydi: dostluk, sade yemek, korkusuzluk. Stoacılar (Epiktetos, Seneca, Marcus Aurelius) gücümüzde olanla olmayanı ayırmayı öğretti; olaylar değil, olaylara dair yargılarımız bizi üzer. Bu fikir bugünkü bilişsel terapiye ilham verdi. Kinik Diyojen ise malı mülkü reddetti; Büyük İskender'e "Gölge etme, başka ihsan istemem" dediği anlatılır.
+> Stoacı soru: Bu benim elimde mi?
+? "Gölge etme, başka ihsan istemem" sözü kime atfedilir? | Diyojen | Epikuros | Zenon | Herakleitos | Sinoplu filozoftur; Sinop'ta heykeli vardır.
+? Stoacılığın temel ayrımı hangisidir? | Elimizde olan ile olmayan | Zengin ile yoksul | Ruh ile beden | Yunan ile barbar | Epiktetos'un El Kitabı bu ayrımla başlar.
+? Epikuros için haz öncelikle nedir? | Acının yokluğu ve dinginlik | Bol yemek ve içki | Şöhret | Siyasi güç | "Epiküryen" sözcüğü bugün onun düşüncesini yanlış yansıtır.
+@2 Psikolojinin kurucuları
+Wilhelm Wundt 1879'da Leipzig'de ilk psikoloji laboratuvarını kurdu. Sigmund Freud davranışın bilinçdışı kökenlerini aradı; id isteği, süperego yasağı, ego dengeyi temsil eder. Düşüncelerinin çoğu bilimsel olarak sınanamadığı için bugün eleştirilir. Jung kolektif bilinçdışı ve arketip kavramlarını geliştirdi. Pavlov köpeklerde koşullanmayı, Skinner ödülün davranışı biçimlendirdiğini gösterdi. Piaget çocuğun dünyayı yetişkinden farklı mantıkla kavradığını buldu. Maslow ihtiyaçları temelden kendini gerçekleştirmeye doğru sıraladı.
+> Freud bilinçdışı, Pavlov koşullanma, Piaget çocuk zihni.
+? Freud'un kuramında ahlaki yasakları temsil eden yapı hangisidir? | Süperego | İd | Ego | Persona | Persona, Jung'un topluma gösterdiğimiz maske için kullandığı terimdir.
+? "Arketip" kavramını psikolojide kim geliştirdi? | Carl Jung | Alfred Adler | Sigmund Freud | Erich Fromm | Adler ise aşağılık duygusu kavramıyla tanınır.
+? İlk psikoloji laboratuvarını kim kurdu? | Wilhelm Wundt | William James | Ivan Pavlov | John Watson | 1879, psikolojinin bağımsız bilim sayılmasının simge yılıdır.
+@3 Bilgi nereden gelir?
+Descartes her şeyden kuşkulandı, ama kuşkulandığından kuşkulanamadı: "Düşünüyorum, öyleyse varım." Akılcılara göre kesin bilgi akıldan gelir. Deneyciler (Locke, Berkeley, Hume) zihni deneyimle dolan boş bir levhaya benzetti. Hume, neden-sonuç bağını hiç görmediğimizi, yalnızca olayların ardışıklığına alıştığımızı söyledi. Kant onu "dogmatik uykusundan uyandıran" kişi saydı ve iki yanı birleştirdi: Bilgi deneyimle başlar, ama zihin onu zaman, mekân ve nedensellik gibi kalıplarla düzenler.
+> Akılcı akıl der, deneyci duyu der, Kant ikisini birleştirir.
+? Zihni "boş levha" sayan filozof kimdir? | John Locke | René Descartes | Spinoza | Leibniz | Latincesi tabula rasa'dır.
+? Kant'ı "dogmatik uykusundan" kim uyandırdı? | David Hume | John Locke | Voltaire | Rousseau | Hume'un nedensellik eleştirisi Kant'ı yeni bir yol aramaya itti.
+? Descartes'ın kuşku yönteminde sarsılmaz bulduğu şey neydi? | Düşünen benliğin varlığı | Duyuların doğruluğu | Dünyanın yuvarlaklığı | Geometri | "Cogito ergo sum" bunu dile getirir.
+@3 Ünlü deneyler neyi gösterdi, neyi göstermedi?
+Stanley Milgram'ın 1960'lardaki deneyinde katılımcıların yaklaşık yüzde 65'i, otoritenin isteğiyle başkasına en yüksek elektrik şokunu verdiğini sandı. Asch, insanların açıkça yanlış bir cevaba grup baskısıyla uyabildiğini gösterdi. Zimbardo'nun Stanford Hapishane Deneyi (1971) uzun süre "rol insanı bozar" diye anlatıldı; bugün gardiyanların yönlendirildiği bilindiği için ciddi biçimde sorgulanıyor. Marşmelov testinin geleceği öngörme gücü de yeni çalışmalarda epey zayıf çıktı. Ünlü olmak, sağlam olmak demek değildir.
+> Milgram otoriteyi, Asch uyumu ölçtü; Stanford artık şüpheli.
+? Otoriteye itaati şok düzeneğiyle inceleyen kimdir? | Stanley Milgram | Solomon Asch | Philip Zimbardo | Walter Mischel | Şoklar gerçek değildi, karşıdaki kişi oyuncuydu.
+? Asch deneylerinde katılımcılar neyi karşılaştırıyordu? | Çizgi uzunluklarını | Renk tonlarını | Ses yüksekliklerini | Ağırlıkları | Grubun geri kalanı bilerek yanlış cevap veriyordu.
+? Stanford Hapishane Deneyi bugün neden eleştiriliyor? | Gardiyanlar yönlendirildiği için | Yalnız kadınlarla yapıldığı için | Hiç yayımlanmadığı için | Yüz yıl sürdüğü için | Bir bulgunun değeri, tekrarlanabilmesinden gelir.
+@4 Ahlakın üç yolu
+Kontrolden çıkmış bir tramvay beş kişiye gidiyor; makası çevirirsen bir kişi ölür. Faydacı (Bentham, Mill) toplam iyiliği en çoğa çıkarmaya bakar ve çevirir. Kant'ın ödev ahlakı ise sonuca değil ilkeye bakar: Öyle davran ki ilken evrensel yasa olabilsin ve insanı asla yalnızca araç olarak kullanma. Erdem etiği, Aristoteles'in izinde "İyi insan ne yapardı?" diye sorar. Tramvay problemini 1967'de Philippa Foot ortaya attı. Bugün sürücüsüz araç tartışmalarında yeniden gündemde.
+> Sonuç mu, ilke mi, karakter mi? Üç etik, üç soru.
+? "İnsanı yalnızca araç olarak kullanma" ilkesi kimindir? | Kant | Mill | Bentham | Hume | Kategorik buyruğun formüllerinden biridir.
+? Tramvay problemini ilk kim ortaya attı? | Philippa Foot | Hannah Arendt | Peter Singer | Simone de Beauvoir | Judith Jarvis Thomson sonradan ünlü köprü çeşitlemesini ekledi.
+? Faydacılık bir eylemi neye göre değerlendirir? | Sonuçta doğan toplam iyiliğe | Niyetin saflığına | Geleneğe uygunluğa | Kişinin karakterine | "En çok sayıda insana en çok mutluluk" sloganıyla özetlenir.
+@4 Toplum sözleşmesi ve adalet
+Hobbes'a göre devletsiz yaşam "yalnız, yoksul, kötü, vahşi ve kısa" olurdu; insanlar güvenlik için gücü Leviathan'a devreder. Locke doğal hakların (yaşam, özgürlük, mülkiyet) devletten önce geldiğini, devlet bunları çiğnerse halkın direnebileceğini söyledi. Rousseau egemenliği genel iradeye verdi. John Rawls 1971'de şunu sordu: Toplumda hangi konumda doğacağını bilmediğin bir "cehalet peçesi" ardında hangi kuralları seçerdin? Robert Nozick buna karşı, adil edinilmiş mülke dokunulamayacağını savundu.
+> Hobbes güvenlik, Locke hak, Rousseau genel irade, Rawls hakkaniyet.
+? "Leviathan" kimin eseridir? | Thomas Hobbes | John Locke | Montesquieu | Machiavelli | İngiliz İç Savaşı'nın gölgesinde yazıldı.
+? Cehalet peçesinin amacı nedir? | Tarafsız kurallar seçtirmek | Bilgiyi yasaklamak | Suçluyu gizlemek | Oy kullanmayı sınırlamak | En kötü konumda doğabileceğini bilen kişi adil kurallar ister.
+? Rawls'a karşı mülkiyet hakkını savunan düşünür kimdir? | Robert Nozick | Jürgen Habermas | Karl Marx | Amartya Sen | Kitabı Anarşi, Devlet ve Ütopya adını taşır.
+@5 Nietzsche'den Foucault'ya
+Nietzsche "Tanrı öldü" derken bir zafer değil, bir kriz ilan ediyordu: Batı'nın değerlerini taşıyan temel çöküyor, hiçlik kapıdaydı. Yanıtı, kendi değerlerini yaratabilen insandı. Heidegger varlığı, ölümünün bilincindeki insandan yola çıkarak sordu. Sartre "Varoluş özden önce gelir" dedi: Önce var oluruz, ne olduğumuzu seçimlerimiz kurar. Beauvoir bunu "Kadın doğulmaz, kadın olunur" diye toplumsal cinsiyete uyguladı. Foucault ise iktidarın yalnızca yasaklamadığını; hapishane, hastane ve okul yoluyla "normal"i ürettiğini gösterdi.
+> Nietzsche krizi, Sartre özgürlüğü, Foucault iktidarı düşündü.
+? "Varoluş özden önce gelir" kimin tezidir? | Jean-Paul Sartre | Martin Heidegger | Søren Kierkegaard | Albert Camus | Varoluşçuluğun özet cümlesidir.
+? "Kadın doğulmaz, kadın olunur" hangi kitaptadır? | İkinci Cinsiyet | Bulantı | Hapishanenin Doğuşu | Cinsiyet Belası | Cinsiyet Belası Judith Butler'ındır.
+? Foucault'nun panoptikon örneği neyi anlatır? | Gözetlenme olasılığının insanı kendi kendine denetletmesini | Hapishanelerin kapatılmasını | Mutlak karanlığı | Devletin yok oluşunu | Panoptikon tasarımı aslen Jeremy Bentham'ındır.
+@5 Bilim felsefesi: neye bilim deriz?
+Karl Popper'a göre bir kuram, yanlışlanabildiği ölçüde bilimseldir. "Bütün kuğular beyazdır" cümlesini bin beyaz kuğu kanıtlamaz, bir siyah kuğu çürütür. Thomas Kuhn 1962'de bilimin düz çizgide ilerlemediğini öne sürdü: Olağan bilim bir paradigma içinde çalışır, anomaliler birikince devrim olur; Kopernik gibi. Imre Lakatos kuramları tek tek değil, araştırma programları olarak değerlendirdi. Paul Feyerabend tek bir bilimsel yöntem olduğunu reddetti: "Ne olsa gider." Bugünün psikolojisindeki tekrarlanabilirlik krizi bu tartışmayı yeniden canlandırdı.
+> Popper yanlışlama, Kuhn paradigma, Lakatos program, Feyerabend yönteme hayır.
+? "Paradigma değişimi" kavramını yaygınlaştıran kimdir? | Thomas Kuhn | Karl Popper | Imre Lakatos | Rudolf Carnap | Bilimsel Devrimlerin Yapısı kitabıyla.
+? Popper'a göre astroloji neden bilim değildir? | Yanlışlanabilir öngörüler sunmadığı için | Eski olduğu için | Matematik kullanmadığı için | Popüler olduğu için | Her sonuca uyan bir iddia, hiçbir şeyi dışlamaz.
+? "Ne olsa gider" sözü kimindir? | Paul Feyerabend | Thomas Kuhn | Bertrand Russell | Auguste Comte | Kitabı Yönteme Karşı'dır.
+# toplum
+! 1 Yasama, yürütme ve yargının ayrı organlarda olmasına ne denir? | Kuvvetler ayrılığı | Federalizm | Laiklik | Cumhuriyetçilik
+! 2 Fiyatların genel düzeyinin sürekli artmasına ne denir? | Enflasyon | Deflasyon | Devalüasyon | Durgunluk
+! 3 "Ulusların Zenginliği"nin yazarı kimdir? | Adam Smith | David Ricardo | Karl Marx | John Maynard Keynes
+! 4 BM Güvenlik Konseyi'nin daimi üyesi olmayan ülke hangisidir? | Almanya | Fransa | Çin | Birleşik Krallık
+! 5 Bir ülkenin karşılaştırmalı üstünlük kuramını geliştiren iktisatçı kimdir? | David Ricardo | Milton Friedman | Joseph Schumpeter | Thomas Malthus
+@1 Devlet nasıl çalışır?
+Yasama yasa yapar, yürütme uygular, yargı denetler. Montesquieu bu güçlerin ayrılmasını özgürlüğün koşulu saydı; çünkü gücü yalnızca güç durdurur. Türkiye'de yasama TBMM'nindir ve 600 milletvekili vardır. 2017 değişikliği ve 2018 seçimiyle yürütme yetkisi Cumhurbaşkanı'nda toplandı. Yasaların Anayasa'ya uygunluğunu Anayasa Mahkemesi denetler. Hukuk devleti, yönetenlerin de kurala bağlı olması demektir. Hukukta normlar hiyerarşisi vardır: Anayasa en üsttedir, altında kanunlar, onun altında yönetmelikler gelir; alt kural üsttekine aykırı olamaz.
+> Güç bölünmezse denetlenemez; en üst kural anayasadır.
+? Kuvvetler ayrılığıyla en çok anılan düşünür kimdir? | Montesquieu | Rousseau | Voltaire | Machiavelli | Eseri Kanunların Ruhu Üzerine'dir.
+? Kanunların Anayasa'ya uygunluğunu Türkiye'de kim denetler? | Anayasa Mahkemesi | Danıştay | Yargıtay | Sayıştay | Yargıtay adli, Danıştay idari yargının üst mahkemesidir.
+? Hangi sıralama yukarıdan aşağıya doğrudur? | Anayasa, kanun, yönetmelik | Kanun, anayasa, yönetmelik | Yönetmelik, kanun, anayasa | Anayasa, yönetmelik, kanun | Alt düzeydeki kural üst düzeydekine aykırı olamaz.
+@1 Enflasyon ve paran
+Enflasyon, fiyatların genel olarak ve sürekli artmasıdır; yani aynı parayla daha az şey alırsın. Yıllık enflasyon yüzde 50 iken paran yüzde 40 faiz getiriyorsa nominal kazancın var, reel kaybın vardır. Merkez bankası faizi artırınca borçlanma pahalanır, harcama yavaşlar, fiyat baskısı azalabilir. Enflasyon düşüyor demek fiyatlar düşüyor demek değildir; yalnızca daha yavaş artıyorlardır. Fiyatların gerçekten düşmesine deflasyon denir ve o da tehlikelidir: Herkes alışverişi erteler, ekonomi durur.
+> Enflasyonun düşmesi, fiyatların düşmesi değildir.
+? Enflasyon yüzde 60'tan yüzde 30'a inerse fiyatlara ne olur? | Daha yavaş artmayı sürdürür | Yarıya iner | Sabit kalır | Yüzde 30 düşer | Azalan, artışın hızıdır.
+? Paranın faizi yüzde 40, enflasyon yüzde 50 ise ne olur? | Alım gücün azalır | Alım gücün artar | Alım gücün değişmez | Borcun silinir | Reel getiri kabaca faizden enflasyonun çıkarılmasıyla bulunur.
+? Merkez bankası enflasyonla mücadelede genellikle ne yapar? | Faizi artırır | Faizi sıfırlar | Vergi toplar | Para basımını hızlandırır | Vergi ve harcama ise hükümetin maliye politikasıdır.
+@2 Arz, talep ve fırsat maliyeti
+Bir mal azalır ama isteyen aynı kalırsa fiyatı yükselir; bollaşırsa düşer. Zamlanınca çok daha az alınan malın talebi esnektir (tatil), pek değişmeyeninki esnek değildir (ilaç). Fırsat maliyeti, bir seçim için vazgeçtiğin en iyi seçenektir: Üniversite okumanın bedeli yalnızca harç değil, o yıllarda kazanamadığın ücrettir. Adam Smith 1776'da, kendi çıkarını kovalayanların rekabetle topluma da yarar sağlayabildiğini "görünmez el" benzetmesiyle anlattı. Kirlilik gibi üçüncü kişiye binen maliyete dışsallık denir.
+> Her seçimin gerçek bedeli, vazgeçtiğin en iyi seçenektir.
+? Fırsat maliyeti nedir? | Vazgeçilen en iyi seçeneğin değeri | İndirimden kazanılan para | Bir malın etiket fiyatı | Kredi faizi | Bedava bir konserin bile fırsat maliyeti vardır: o akşam yapabileceğin diğer şey.
+? Bir fabrikanın dereyi kirletmesi iktisatta neye örnektir? | Olumsuz dışsallığa | Esnek talebe | Görünmez ele | Tekelciliğe | Maliyeti fabrikanın değil başkalarının ödediği durumdur.
+? Hangisinin talebi fiyata en az duyarlıdır? | İnsülin | Sinema bileti | Yurt dışı tatili | Tatlı | Zorunlu ve yerine başka şey konamayan malın talebi esnek değildir.
+@2 Uluslararası örgütler sözlüğü
+Birleşmiş Milletler 1945'te kuruldu; Güvenlik Konseyi'nin veto yetkili beş daimi üyesi ABD, Rusya, Çin, Britanya ve Fransa'dır. NATO (1949) askeri ittifaktır; 5. maddeye göre birine saldırı hepsine saldırı sayılır. Türkiye 1952'de katıldı. Avrupa Birliği ekonomik ve siyasi birliktir. Avrupa Konseyi ise ayrı bir örgüttür: Türkiye 1949'dan beri üyesidir ve Avrupa İnsan Hakları Mahkemesi ona bağlıdır. IMF ödeme sıkıntısındaki ülkelere borç verir, Dünya Bankası kalkınma projelerini destekler.
+> Avrupa Birliği ile Avrupa Konseyi aynı şey değildir.
+? Avrupa İnsan Hakları Mahkemesi hangi örgüte bağlıdır? | Avrupa Konseyi | Avrupa Birliği | Birleşmiş Milletler | NATO | Mahkeme Strazburg'dadır.
+? Türkiye NATO'ya hangi yıl katıldı? | 1952 | 1945 | 1963 | 1980 | Yunanistan'la aynı yıl üye oldu.
+? NATO'nun 5. maddesi neyi düzenler? | Ortak savunmayı | Üyelikten çıkışı | Ortak para birimini | Serbest dolaşımı | Bugüne kadar yalnızca 11 Eylül 2001 saldırılarından sonra işletildi.
+@3 Smith, Marx, Keynes, Hayek
+Adam Smith işbölümünün verimi nasıl uçurduğunu bir iğne fabrikasıyla anlattı. Karl Marx aynı fabrikada başka bir şey gördü: İşçinin ürettiği değerin bir kısmına, yani artı değere, sermaye sahibi el koyuyordu. 1929 Büyük Buhranı'nda piyasalar kendiliğinden toparlanmayınca John Maynard Keynes, devletin harcamayla talebi canlandırmasını önerdi. Friedrich Hayek ise fiyatların milyonlarca insanın dağınık bilgisini taşıdığını, merkezi planlamanın bunu toplayamayacağını savundu. 1970'lerde Milton Friedman para arzını öne çıkardı.
+> Smith işbölümü, Marx artı değer, Keynes talep, Hayek dağınık bilgi.
+? Krizde devlet harcamasının artırılmasını savunan iktisatçı kimdir? | Keynes | Hayek | Friedman | Smith | "Uzun vadede hepimiz ölüyüz" sözü onundur.
+? Marx'ın "artı değer"i nedir? | İşçinin ürettiği değerin ödenmeyen kısmı | Devletin topladığı vergi | Malın reklam değeri | İhracat fazlası | Das Kapital'in merkez kavramıdır.
+? Hayek'e göre fiyatların asıl işlevi nedir? | Dağınık bilgiyi iletmek | Zengini korumak | Vergi toplamak | Üretimi yasaklamak | Kalay pahalanınca nedenini bilmeden daha az kullanırız.
+@3 Hukukun temel ilkeleri
+Suçsuzluk karinesi, suçu kanıtlanana kadar herkesin masum sayılmasıdır; kanıtlama yükü iddia edene düşer. Kanunsuz suç ve ceza olmaz: Yapıldığı sırada yasada suç sayılmayan eylem cezalandırılamaz. Ceza hukuku devletle kişi arasındaki suçu, özel hukuk kişiler arasındaki ilişkiyi düzenler. Kıta Avrupası sistemi yazılı kanuna, Anglosakson sistemi mahkeme kararlarına, yani içtihada daha çok dayanır. Kazanılmış hak, zamanaşımı ve orantılılık da sık karşılaşacağın kavramlardır. Tutukluluk ceza değil, bir tedbirdir.
+> İddia eden kanıtlar; tutukluluk ceza değil tedbirdir.
+? Suçsuzluk karinesine göre kanıt yükü kimdedir? | İddia edende | Sanıkta | Tanıkta | Hâkimde | "Şüpheden sanık yararlanır" ilkesi de bununla ilişkilidir.
+? Mahkeme kararlarının emsal olarak ağır bastığı sistem hangisidir? | Anglosakson hukuku | Kıta Avrupası hukuku | Roma hukuku | Kilise hukuku | İngiltere ve ABD bu gelenektedir.
+? Tutuklama hukuken nedir? | Bir tedbir | Bir ceza | Bir hüküm | Bir af | Kaçma veya delilleri karartma şüphesi gibi koşullara bağlıdır.
+@4 2008 krizi nasıl patladı?
+ABD'de bankalar ödeme gücü düşük kişilere bol konut kredisi verdi. Bu krediler paketlenip menkul kıymete çevrildi, derecelendirme kuruluşları riskli dilimlere yüksek not verdi, dünyanın dört yanına satıldı. Konut fiyatları düşünce paketlerin değeri çöktü; kimde ne kadar zarar olduğu bilinmediği için bankalar birbirine borç vermeyi kesti. Eylül 2008'de Lehman Brothers battı. Devletler bankaları kurtardı, merkez bankaları tahvil alarak piyasaya para sürdü; buna niceliksel genişleme denir. "Batamayacak kadar büyük" deyimi ahlaki tehlike tartışmasını doğurdu.
+> Kötü kredi, paketleme, yanlış not ve güven kaybı: krizin dört halkası.
+? Eylül 2008'de batan yatırım bankası hangisidir? | Lehman Brothers | Goldman Sachs | JPMorgan | Morgan Stanley | ABD tarihinin en büyük iflasıydı.
+? "Ahlaki tehlike" iktisatta ne demektir? | Zararı başkası üstlenince daha çok risk almak | Rüşvet almak | Kumar bağımlılığı | Vergi kaçırmak | Kurtarılacağını bilen banka daha pervasız davranabilir.
+? Merkez bankasının tahvil alarak piyasaya para sürmesine ne denir? | Niceliksel genişleme | Devalüasyon | Kemer sıkma | Konsolidasyon | Faiz zaten sıfıra yakınken başvurulan araçtır.
+@4 Propaganda ve kamuoyu
+Edward Bernays 1920'lerde kamuoyunun yönlendirilebileceğini savundu; kadınların sigara içmesini "özgürlük meşalesi" diye pazarladı. Gündem belirleme kuramına göre medya ne düşüneceğimizi değil, ne hakkında düşüneceğimizi belirler. Çerçeveleme, aynı olguyu farklı sözcükle sunmaktır: "vergi indirimi" ile "kamu gelir kaybı" gibi. Suskunluk sarmalında kişi azınlıkta kaldığını sanınca susar, sustukça gerçekten azınlık görünür. Yankı odasında yalnız benzer görüşler dolaşır. Dezenformasyon bilerek, mezenformasyon bilmeden yayılan yanlış bilgidir.
+> Haberi okurken sor: Hangi sözcük seçildi, ne dışarıda bırakıldı?
+? Bilmeden yayılan yanlış bilgiye ne denir? | Mezenformasyon | Dezenformasyon | Propaganda | Sansür | Dezenformasyonda aldatma niyeti vardır.
+? Azınlıkta olduğunu sanan kişinin susmasını anlatan kuram hangisidir? | Suskunluk sarmalı | Gündem belirleme | Yankı odası | Çerçeveleme | Elisabeth Noelle-Neumann geliştirdi.
+? Gündem belirleme kuramının özü nedir? | Medya hangi konuyu düşüneceğimizi etkiler | Medya her zaman yalan söyler | Halk medyayı hiç izlemez | Devlet gündemi yasaklar | McCombs ve Shaw 1972'de sınadı.
+@5 Kurumlar ve ulusların kaderi
+Neden bazı ülkeler zengin, bazıları yoksul? Acemoğlu, Johnson ve Robinson kurumları öne çıkardı: Kapsayıcı kurumlar mülkiyeti ve rekabeti korur, sömürücü kurumlar serveti dar bir elite aktarır. Üçü 2024 Nobel Ekonomi Ödülü'nü aldı. Kuzey ve Güney Kore sık verilen örnektir: aynı coğrafya ve kültür, farklı kurumlar. Jared Diamond ise Tüfek, Mikrop ve Çelik'te evcilleştirilebilir bitki ve hayvanlara, yani coğrafyaya ağırlık verir. Amartya Sen kalkınmayı gelir değil, insanın yapabilirliklerinin genişlemesi olarak tanımlar.
+> Acemoğlu kurum, Diamond coğrafya, Sen yapabilirlik der.
+? 2024 Nobel Ekonomi Ödülü'nü paylaşan Türkiye doğumlu iktisatçı kimdir? | Daron Acemoğlu | Dani Rodrik | Kemal Derviş | Şevket Pamuk | "Ulusların Düşüşü"nü James Robinson'la yazdı.
+? Kuzey-Güney Kore karşılaştırması neyi öne çıkarır? | Kurumların belirleyiciliğini | İklimin etkisini | Dilin önemini | Nüfusun önemini | Coğrafya ve kültür ortak olduğu için doğal deney gibi kullanılır.
+? "Yapabilirlik yaklaşımı" kimin adıyla anılır? | Amartya Sen | Jared Diamond | Milton Friedman | Paul Krugman | İnsani Gelişme Endeksi bu düşünceden esinlenir.
+@5 Oyun kuramı ve iş birliği
+İki tutuklu ayrı odalarda sorgulanıyor. İkisi de susarsa az, biri itiraf ederse öteki çok ceza alır. Tek tek bakınca itiraf hep daha kârlıdır; sonuçta ikisi de itiraf eder ve susmaktan daha kötü duruma düşerler. Tutuklu ikilemi, bireysel aklın ortak zarara yol açabileceğini gösterir. Hiç kimsenin tek başına strateji değiştirip kazanamadığı duruma Nash dengesi denir. Oyun tekrarlanırsa "kısasa kısas" gibi iş birliği stratejileri kazanabilir. Elinor Ostrom, ortak kaynakların topluluklarca kendi kurallarıyla korunabildiğini gösterip 2009'da Nobel aldı.
+> Tek seferlik oyunda ihanet, tekrarlanan oyunda güven kazanabilir.
+? Nash dengesinde hangi koşul vardır? | Kimse tek başına değişerek kazanamaz | Herkes en iyi sonucu alır | Toplam kazanç en çoktur | Oyuncular anlaşma imzalar | Denge, ortak açıdan kötü bir sonuç da olabilir.
+? Ortak kaynakların yerel kurallarla korunabildiğini gösteren kimdir? | Elinor Ostrom | Garrett Hardin | John Nash | Esther Duflo | Hardin ise 1968'de ortak malların trajedisini yazmıştı.
+? Tekrarlanan tutuklu ikileminde başarısıyla ünlenen strateji hangisidir? | Kısasa kısas | Hep ihanet | Rastgele seçim | Hep susmak | Robert Axelrod'un bilgisayar turnuvalarında öne çıktı.
+# teknoloji
+! 1 Bilgisayarın bilgiyi temsil ettiği en küçük birim hangisidir? | Bit | Bayt | Piksel | Megabayt
+! 2 World Wide Web'i kim geliştirdi? | Tim Berners-Lee | Bill Gates | Steve Jobs | Vint Cerf
+! 3 Buhar makinesini verimli hale getirerek Sanayi Devrimi'ni hızlandıran kimdir? | James Watt | Thomas Edison | Michael Faraday | George Stephenson
+! 4 İki asal sayının çarpımına dayanan ünlü açık anahtarlı şifreleme hangisidir? | RSA | AES | Enigma | Sezar
+! 5 Çiplerdeki transistör sayısının yaklaşık iki yılda bir ikiye katlandığı gözlemine ne denir? | Moore yasası | Metcalfe yasası | Amdahl yasası | Murphy yasası
+@1 Bilgisayar nasıl düşünür?
+Bilgisayar yalnızca iki durumu ayırt eder: akım var ya da yok, yani 1 ya da 0. Buna bit denir; sekiz bit bir bayttır. Harfler, fotoğraflar, şarkılar hep bu sayılara çevrilir. İşlemci hesap yapar, RAM üzerinde çalışılan bilgiyi geçici tutar, disk kalıcı saklar; elektrik kesilince RAM silinir. Algoritma, bir işi yapmanın adım adım tarifidir; yemek tarifi de bir algoritmadır. Sözcük, 9. yüzyıl bilgini Harezmî'nin adından gelir; cebir sözcüğü de onun kitabındandır.
+> Algoritma sözcüğü Harezmî'nin adından gelir.
+? "Algoritma" sözcüğü kimin adından gelir? | Harezmî | İbn-i Sina | Farabi | Ömer Hayyam | Latinceleşmiş adı Algoritmi'dir.
+? Elektrik kesilince içeriği silinen bellek hangisidir? | RAM | Sabit disk | SSD | USB bellek | Bu yüzden kaydetmediğin belge kaybolur.
+? Bir bayt kaç bittir? | 8 | 2 | 10 | 1024 | Sekiz bitle 256 farklı değer gösterilir.
+@1 Hayatı değiştiren icatlar
+Gutenberg 1450 dolaylarında hareketli metal harflerle baskıyı Avrupa'da yaygınlaştırdı; kitap ucuzladı, okuryazarlık arttı. Hareketli harf daha önce Çin ve Kore'de de biliniyordu. James Watt 1769'da buhar makinesini çok daha verimli kıldı. Alexander Graham Bell 1876'da telefonun patentini aldı. Edison kullanışlı ampulü ve elektrik dağıtımını geliştirdi, Tesla'nın dalgalı akım sistemi ise uzak mesafelere elektrik taşımada kazandı. Wright kardeşler 1903'te motorlu uçağı ilk kez denetimli biçimde uçurdu.
+> Çoğu icat tek dahinin değil, birbirine eklenen adımların ürünüdür.
+? Uzak mesafeye elektrik iletiminde yaygınlaşan sistem kiminle anılır? | Nikola Tesla | Thomas Edison | Alessandro Volta | Benjamin Franklin | Dalgalı akımın gerilimi transformatörle kolayca değiştirilebilir.
+? Wright kardeşlerin ilk motorlu uçuşu hangi yıldaydı? | 1903 | 1876 | 1927 | 1914 | 1927 Lindbergh'in Atlas Okyanusu'nu tek başına geçtiği yıldır.
+? Matbaanın en önemli toplumsal etkisi neydi? | Bilginin ucuzlayıp yayılması | Kâğıdın icadı | El yazısının başlaması | Dillerin tekleşmesi | Reform hareketi de basılı metinlerle hızla yayıldı.
+@2 İnternet ile web aynı şey değil
+İnternet, bilgisayarları bağlayan ağların ağıdır; kökeni 1969'daki ARPANET'tir. Web ise onun üzerinde çalışan bir hizmettir: Tim Berners-Lee 1989'da CERN'de önerdi. E-posta web'den önce de vardı. Veri küçük paketlere bölünür, her paket kendi yolundan gider ve hedefte birleştirilir. DNS, yazdığın adresi sayısal IP adresine çeviren telefon rehberidir. HTTPS'teki S, iletişimin şifreli olduğunu gösterir ama sitenin dürüst olduğunu garanti etmez. Kıtalararası verinin çoğu uydudan değil, deniz altı kablolarından geçer.
+> İnternet yol, web o yoldaki araçlardan biridir.
+? Kıtalararası internet trafiğinin çoğu nereden geçer? | Deniz altı kablolarından | Uydulardan | Radyo kulelerinden | Uçaklardan | Fiber kablolar uydudan daha hızlı ve yüksek kapasitelidir.
+? DNS'in görevi nedir? | Alan adını IP adresine çevirmek | Virüs temizlemek | Dosyaları şifrelemek | Ekranı yenilemek | Rehberde addan telefon numarası bulmak gibidir.
+? HTTPS bir site için neyi garanti etmez? | Sahibinin dürüst olduğunu | Bağlantının şifrelendiğini | Verinin yolda gizlendiğini | Sertifika kullanıldığını | Dolandırıcılar da HTTPS kullanabilir.
+@2 Sanayi devrimleri zinciri
+Birinci Sanayi Devrimi 18. yüzyıl sonunda İngiltere'de kömür, buhar ve dokuma makineleriyle başladı. İkincisi 19. yüzyıl sonunda elektrik, çelik, petrol ve üretim bandıyla geldi; Henry Ford bantla otomobili ucuzlattı. Üçüncüsü 20. yüzyılda elektronik ve bilgisayardır. Bugünkü yapay zekâ ve bağlantılı makineler için dördüncü denir. Her dalga yeni zenginlik yarattı, ama geçişte bazı işler yok oldu. 1811'de makineleri kıran Luddistler teknolojiden çok, ücretlerini ezen kullanım biçimine karşıydı.
+> Buhar, elektrik, bilgisayar, bağlantılı zekâ: dört dalga.
+? İkinci Sanayi Devrimi'nin simge enerjisi hangisidir? | Elektrik | Buhar | Rüzgâr | Nükleer enerji | Buhar birincinin simgesidir.
+? Luddistler aslında neye karşı çıkıyordu? | Makinelerin ücretlerini ezecek biçimde kullanılmasına | Her tür bilime | Okulların açılmasına | Demiryoluna | Çoğu usta dokuma işçisiydi ve makine kullanmayı biliyordu.
+? Sanayi Devrimi ilk nerede başladı? | İngiltere | Almanya | ABD | Fransa | Kömür, sermaye ve geniş pazar bunda etkiliydi.
+@3 Alan Turing ve makinenin sınırı
+Alan Turing 1936'da her hesabı yapabilen kuramsal bir makine tasarladı; bugünkü bilgisayarın soyut atası budur. Aynı yazıda, bazı problemleri hiçbir programın çözemeyeceğini de kanıtladı. Savaşta Bletchley Park'ta, Polonyalı matematikçilerin çalışmalarını ilerleterek Enigma şifresinin kırılmasında kilit rol oynadı. 1950'de "Makineler düşünebilir mi?" sorusunu bir taklit oyununa çevirdi: Turing testi. Eşcinselliği nedeniyle 1952'de mahkûm edildi, 1954'te öldü. Ada Lovelace ise 1843'te bir makine için yazdığı algoritmayla ilk programcı sayılır.
+> Turing bilgisayarın hem gücünü hem sınırını tanımladı.
+? Turing testi neyi ölçmeyi önerir? | Makinenin yazışmada insandan ayırt edilememesini | İşlemci hızını | Şifrenin gücünü | Matematik bilgisini | Turing "düşünmek" yerine sınanabilir bir soru koydu.
+? İlk bilgisayar programcısı sayılan kişi kimdir? | Ada Lovelace | Grace Hopper | Charles Babbage | Katherine Johnson | Babbage'ın Analitik Makinesi için yazdı. Şair Byron'ın kızıydı.
+? Enigma'nın kırılmasında ilk büyük adımı atanlar kimlerdi? | Polonyalı matematikçiler | Sovyet casusları | Amerikan donanması | İtalyan mühendisler | Marian Rejewski ve arkadaşları 1932'de ilk başarıyı elde etti.
+@3 Uzay yarışı ve bugünü
+Sovyetler 1957'de ilk uydu Sputnik'i, 1961'de ilk insan Yuri Gagarin'i uzaya gönderdi; Valentina Tereşkova 1963'te uzaya çıkan ilk kadın oldu. ABD 20 Temmuz 1969'da Apollo 11 ile Ay'a indi: Neil Armstrong ve Buzz Aldrin yürüdü, Michael Collins yörüngede kaldı. Voyager 1 bugün insan yapımı en uzak nesnedir. Uluslararası Uzay İstasyonu'nda 2000'den beri kesintisiz insan yaşıyor. Astronotların ağırlıksız görünmesi çekim olmadığından değil, sürekli serbest düşüşte olduklarındandır.
+> İstasyonda çekim vardır; astronotlar sürekli düşmektedir.
+? Uzaya çıkan ilk insan kimdir? | Yuri Gagarin | Neil Armstrong | Alan Shepard | Aleksey Leonov | Leonov ilk uzay yürüyüşünü yaptı.
+? Apollo 11'de Ay'a ayak basmayan astronot kimdir? | Michael Collins | Buzz Aldrin | Neil Armstrong | Jim Lovell | Komuta modülünde yörüngede bekledi. Lovell bu uçuşta yoktu.
+? İstasyondaki astronotlar neden ağırlıksız görünür? | Sürekli serbest düşüşte oldukları için | Orada çekim sıfır olduğu için | Hava olmadığı için | Özel giysi giydikleri için | O yükseklikte çekim, yeryüzündekinin yaklaşık yüzde 90'ıdır.
+@4 Yapay zekâyı doğru anlamak
+Klasik programda kuralı insan yazar; makine öğrenmesinde sistem kuralı örneklerden çıkarır. Sinir ağları katmanlar halinde sayısal ağırlıkları ayarlar; derin öğrenme çok katmanlı ağdır. 2017'de yayımlanan transformer mimarisi, bugünkü dil modellerinin temelidir. Bu modeller sıradaki sözcük parçasını tahmin etmeyi öğrenir; bu yüzden akıcı ama yanlış cümle de kurabilirler, buna halüsinasyon denir. Eğitim verisindeki önyargı sonuca taşınabilir. IBM'in Deep Blue'su 1997'de satrançta Kasparov'u, AlphaGo 2016'da Go'da Lee Sedol'u yendi.
+> Akıcılık doğruluk değildir; yapay zekâ cevabı da kaynak ister.
+? Dil modelinin uydurma bilgiyi güvenle sunmasına ne denir? | Halüsinasyon | Aşırı ısınma | Gecikme | Sıkıştırma | Bu yüzden önemli bilgiyi kaynağından doğrulamak gerekir.
+? Bugünkü büyük dil modellerinin temel mimarisi hangisidir? | Transformer | Karar ağacı | Uzman sistem | Genetik algoritma | "Attention Is All You Need" makalesiyle tanıtıldı.
+? Lee Sedol'u Go'da yenen program hangisidir? | AlphaGo | Deep Blue | Watson | Stockfish | Go'daki olası konum sayısı satrançtan çok daha fazladır.
+@4 Şifreleme: iki anahtarlı kilit
+Sezar şifresi harfleri kaydırır; frekans sayımıyla kolayca kırılır. Bu yöntemi 9. yüzyılda Kindî yazıya geçirdi. Simetrik şifrelemede iki taraf aynı anahtarı kullanır, ama onu güvenle paylaşmak zordur. 1970'lerde açık anahtarlı şifreleme bunu çözdü: Herkese açık anahtarla kilitlenen mesajı yalnız gizli anahtar açar. RSA, iki büyük asalı çarpmanın kolay, sonucu çarpanlarına ayırmanın çok zor olmasına dayanır. Uçtan uca şifrelemede hizmeti sunan şirket bile mesajı okuyamaz. Büyük kuantum bilgisayarlar RSA'yı tehdit edebilir.
+> Açık anahtar kilitler, gizli anahtar açar.
+? Frekans analiziyle şifre çözmeyi ilk yazıya döken bilgin kimdir? | Kindî | Harezmî | Biruni | İbn Heysem | İbn Heysem optik çalışmalarıyla tanınır.
+? RSA'nın güvenliği neye dayanır? | Büyük sayıları çarpanlarına ayırmanın zorluğuna | Anahtarın gizli dağıtılmasına | Harflerin kaydırılmasına | İnternet hızına | Açık anahtar herkesçe bilinebilir.
+? Uçtan uca şifrelemede mesajı kim okuyabilir? | Yalnız gönderen ve alıcı | Hizmeti sunan şirket | İnternet sağlayıcısı | Herkes | Yine de kimin kiminle ne zaman yazıştığı bilgisi görülebilir.
+@5 Teknoloji toplumu nasıl biçimlendirir?
+Marshall McLuhan "Araç mesajdır" derken, bir aracın içeriğinden çok kendisinin alışkanlıklarımızı değiştirdiğini anlatıyordu: Televizyonun etkisi tek tek programlarda değil, dünyayı görüntüyle kavratmasındadır. Teknolojik determinizm toplumu teknolojinin belirlediğini savunur; karşı görüşe göre toplum hangi teknolojinin nasıl kullanılacağını seçer. Shoshana Zuboff "gözetim kapitalizmi" kavramıyla davranış verisinin hammaddeye dönüşmesini eleştirir. Jevons paradoksu ise verim arttıkça tüketimin azalmak yerine artabildiğini söyler: 19. yüzyılda verimli buhar makineleri kömür talebini büyüttü.
+> Araç mesajdır; verimlilik her zaman tasarruf getirmez.
+? "Araç mesajdır" sözü kimindir? | Marshall McLuhan | Neil Postman | Noam Chomsky | Jean Baudrillard | "Küresel köy" kavramı da onundur.
+? Jevons paradoksu neyi anlatır? | Verimin tüketimi artırabilmesini | Fiyatların sabit kalmasını | Makinelerin yavaşlamasını | Bilginin azalmasını | Az yakan araba daha çok yol yapmaya özendirebilir.
+? "Gözetim kapitalizmi" kavramıyla tanınan düşünür kimdir? | Shoshana Zuboff | Donna Haraway | Sherry Turkle | Hannah Arendt | Turkle insanın teknolojiyle yalnızlaşmasını inceler.
+@5 Çip, enerji ve jeopolitik
+Gordon Moore 1965'te çipteki bileşenlerin düzenli katlandığını gözledi; bugün transistörler atom ölçeğine yaklaştığı için hız kesiliyor. En ileri çiplerin büyük çoğunluğunu Tayvanlı TSMC üretir. Bunları basmak için gereken aşırı morötesi litografi makinelerini yalnızca Hollandalı ASML yapar. Bu dar boğaz çipi jeopolitik meseleye çevirdi. Benzer bağımlılık lityum, kobalt ve nadir toprak elementlerinde de vardır; işlemenin çoğu Çin'dedir. Nükleer fisyon ağır çekirdeği böler, füzyon hafif çekirdekleri birleştirir. ABD'deki NIF 2022'de lazer enerjisinden fazlasını veren ilk füzyon deneyini yaptı.
+> Tasarım, makine, üretim: çip zincirinin her halkası birkaç ülkenin elinde.
+? En ileri çip üretimi için gereken EUV makinelerini hangi şirket yapar? | ASML | TSMC | Intel | Nvidia | TSMC üretir, Nvidia tasarlar.
+? Füzyon nedir? | Hafif çekirdeklerin birleşmesi | Ağır çekirdeğin bölünmesi | Elektronun kopması | Molekülün yanması | Güneş enerjisini füzyondan alır.
+? Moore yasası neden yavaşlıyor? | Transistörler atom ölçeğine yaklaştığı için | Silisyum bittiği için | Talep azaldığı için | Elektrik pahalandığı için | Bu yüzden çip katmanlama gibi yeni yollar deneniyor.
+# inanc
+! 1 Yunan mitolojisinde tanrıların kralı kimdir? | Zeus | Poseidon | Ares | Apollon
+! 2 Budizmin kurucusu olarak bilinen kişi kimdir? | Siddhartha Gautama | Konfüçyüs | Laozi | Zerdüşt
+! 3 İskandinav mitolojisinde dünyanın sonu savaşına ne denir? | Ragnarök | Valhalla | Yggdrasil | Asgard
+! 4 Bilinen en eski büyük destan hangisidir? | Gılgamış | İlyada | Mahabharata | Beowulf
+! 5 "Kahramanın Sonsuz Yolculuğu"nun yazarı kimdir? | Joseph Campbell | Mircea Eliade | James Frazer | Claude Lévi-Strauss
+@1 Olimpos'un ailesi
+Yunan tanrıları insan gibi sever, kıskanır, kavga eder. Zeus gökyüzünün, Poseidon denizin, Hades ölüler ülkesinin efendisidir. Hera evliliğin, Athena bilgeliğin, Afrodit aşkın, Artemis avın tanrıçasıdır. Romalılar aynı tanrıları başka adlarla andı: Zeus Jüpiter, Ares Mars, Afrodit Venüs, Hermes Merkür oldu; gezegenlerin adı buradan gelir. Prometheus ateşi çalıp insana verdiği için cezalandırıldı. Pandora merakla küpü açınca kötülükler yayıldı, içeride yalnızca umut kaldı.
+> Zeus Jüpiter, Ares Mars, Afrodit Venüs, Poseidon Neptün.
+? Afrodit'in Roma mitolojisindeki karşılığı kimdir? | Venüs | Minerva | Juno | Diana | Minerva Athena'nın, Juno Hera'nın, Diana Artemis'in karşılığıdır.
+? Ateşi insanlara veren titan kimdir? | Prometheus | Atlas | Kronos | Epimetheus | Ceza olarak karaciğerini her gün bir kartal yerdi.
+? Pandora'nın kabında en sonda ne kaldı? | Umut | Ölüm | Altın | Kıskançlık | Özgün metinde kap bir kutu değil, büyük bir küptür.
+@1 Dünya dinlerine genel bakış
+Hıristiyanlık yaklaşık 2,3 milyar, İslam yaklaşık 2 milyar inananla en kalabalık dinlerdir. Yahudilik, Hıristiyanlık ve İslam kökenini İbrahim'e bağladığı için İbrahimi dinler diye anılır; üçü için de Kudüs kutsaldır. Hinduizm Hindistan'da doğdu, tek bir kurucusu yoktur; karma ve yeniden doğuş inancını taşır. Budizm MÖ 5. yüzyıl dolaylarında Siddhartha Gautama'nın öğretisiyle ortaya çıktı ve acının istekten doğduğunu söyler. Musevilerin ibadet yeri sinagog, Hıristiyanlarınki kilise, Müslümanlarınki camidir.
+> Üç İbrahimi din tek Tanrı inancını ve Kudüs'ü paylaşır.
+? Hangi dinin bilinen tek bir kurucusu yoktur? | Hinduizm | Budizm | İslam | Hıristiyanlık | Hinduizm binlerce yılda birçok geleneğin birleşmesiyle oluştu.
+? Üç İbrahimi din için de kutsal sayılan kent hangisidir? | Kudüs | Mekke | Roma | Varanasi | Ağlama Duvarı, Kutsal Kabir Kilisesi ve Mescid-i Aksa buradadır.
+? Budizme göre acının temel kaynağı nedir? | İstek ve bağlanma | Tanrıların öfkesi | Bilgisiz atalar | Kötü şans | Bu, Dört Yüce Gerçek'ten ikincisidir.
+@2 Truva ve Odysseus
+Efsaneye göre savaş, Paris'in Sparta kralının eşi Helen'i kaçırmasıyla başladı. Homeros'un İlyada'sı on yıllık savaşın yalnızca birkaç haftasını, Akhilleus'un öfkesini anlatır; tahta at İlyada'da değil, Odysseia'da ve daha geniş biçimde Vergilius'un Aeneis'inde geçer. Odysseia ise Odysseus'un on yıl süren dönüş yolculuğudur: Kyklops, Sirenler, sadık eşi Penelope. Truva kalıntıları Çanakkale'de Hisarlık'tadır; Heinrich Schliemann 1870'lerde kazdı ve aradığı katmanı tahrip etti.
+> İlyada öfkenin, Odysseia dönüşün destanıdır; tahta at İlyada'da yoktur.
+? Tahta at hikâyesi hangi eserde ayrıntılı anlatılır? | Aeneis | İlyada | Theogonia | Antigone | Vergilius'un Latince destanıdır.
+? Akhilleus'un zayıf noktası neresiydi? | Topuğu | Gözü | Kalbi | Omzu | "Aşil topuğu" deyimi buradan gelir; bu hikâye İlyada'da geçmez.
+? Truva kalıntıları hangi ildedir? | Çanakkale | İzmir | Balıkesir | Aydın | Üst üste dokuz ana yerleşim katmanı bulunur.
+@2 Türk mitolojisinden izler
+Eski Türk inancında göğün yüce varlığı Tengri'dir; doğa ruhlarla doludur ve kam, yani şaman, onlarla insan arasında aracılık eder. Ülgen iyiliğin ve göğün, Erlik yeraltının varlığıdır. Umay ana ve çocukları korur. Bozkurt destanlarında kurt, soyun atası ya da yol gösterendir; Ergenekon'da halk dağı eriterek dışarı çıkar. Ağaca çaput bağlamak, nazardan korunmak ve ölünün ardından belirli günlerde yemek vermek gibi âdetlerde bu eski inançların izleri aranır.
+> Tengri gök, Umay koruyucu, Erlik yeraltı.
+? Türk mitolojisinde ana ve çocukları koruyan varlık kimdir? | Umay | Erlik | Ülgen | Asena | Orhun Yazıtları'nda da adı geçer.
+? Ergenekon'dan çıkış nasıl gerçekleşir? | Demir dağ eritilerek | Deniz yarılarak | Gökten merdiven inerek | Bir kuşa binerek | Nevruz'da örsün üzerinde demir dövme bu anlatıya bağlanır.
+? Erlik hangi dünyayla ilişkilidir? | Yeraltı | Gökyüzü | Deniz | Orman | Altay anlatılarında Ülgen'in karşıtıdır.
+@3 Kuzey ve Mısır: iki ölüm anlayışı
+İskandinav mitolojisinde Odin bilgelik için bir gözünü verir, Thor çekiciyle devlerle savaşır, düzenbaz Loki yıkımı hazırlar. Dokuz dünya Yggdrasil ağacında bağlanır ve tanrılar Ragnarök'te öleceklerini bilir. İngilizce Wednesday Odin'in (Woden), Thursday Thor'un günüdür. Mısır'da ise ölüm bir geçiştir: Anubis ölünün kalbini doğruluk tüyü Maat ile tartar, ağır gelen kalbi canavar Ammit yer. Osiris'in kardeşi Set tarafından öldürülüp İsis'in onu diriltmesi, Mısır'ın yeniden doğuş mitidir.
+> Kuzeyde tanrılar da ölür; Mısır'da kalp tüyle tartılır.
+? Mısır inancında ölünün kalbi neyle tartılır? | Maat'ın tüyüyle | Altın bir taşla | Bir papirüsle | Nil suyuyla | Maat doğruluk ve düzenin tanrıçasıdır.
+? Odin bir gözünü neden feda etti? | Bilgelik için | Zenginlik için | Aşk için | Savaşı bitirmek için | Mimir'in kuyusundan içebilmek için verdi.
+? İngilizce "Thursday" hangi tanrının adını taşır? | Thor | Odin | Freya | Tyr | Tuesday Tyr'in, Friday Frigg ya da Freya'nın günüdür.
+@3 İslam dünyasında düşünce ve mezhepler
+Hz. Muhammed'in 632'de ölümünden sonra kimin yöneteceği tartışması, zamanla Sünni ve Şii ayrımına dönüştü. Şiiler önderliğin Hz. Ali ve soyunda olması gerektiğini savunur; 680'deki Kerbela bu geleneğin merkezindedir. Sünnilikte dört büyük fıkıh mezhebi vardır: Hanefi, Şafii, Maliki, Hanbeli. Tasavvuf içsel deneyimi öne çıkarır. Bağdat'ta Beytü'l-Hikme çevresinde Yunan eserleri Arapçaya çevrildi. İbn Rüşd'ün Aristoteles yorumları Avrupa'yı etkiledi; Gazali ise filozofların bazı görüşlerini eleştirdi.
+> Ayrılık önce siyasi bir soruydu: Topluluğu kim yönetecek?
+? Kerbela olayı hangi yıl yaşandı? | 680 | 632 | 750 | 1071 | Hz. Hüseyin ve yanındakiler öldürüldü; her yıl Muharrem ayında anılır.
+? Aristoteles yorumlarıyla Avrupa'da "Averroes" diye tanınan kimdir? | İbn Rüşd | İbn Sina | Farabi | Gazali | İbn Sina ise Avicenna adıyla bilinir.
+? Türkiye'de Sünniler arasında en yaygın fıkıh mezhebi hangisidir? | Hanefi | Maliki | Hanbeli | Caferi | Caferilik Şii fıkıh mezhebidir.
+@4 Gılgamış ve tufan anlatıları
+Gılgamış Destanı'nın kökü MÖ 3. binyıl Sümer şiirlerine uzanır. Uruk kralı Gılgamış, dostu Enkidu ölünce ölümsüzlüğü arar; bulduğu gençlik otunu bir yılan çalar ve kral, insanın payına düşenin ölümlülük olduğunu anlar. Utnapiştim ona tanrıların tufanından bir gemiyle kurtulduğunu anlatır. George Smith 1872'de bu tableti okuyunca, Nuh anlatısına benzerliği büyük yankı uyandırdı. Benzer tufan öyküleri Hint ve Yunan geleneğinde de vardır; ortak kaynak mı, benzer deneyim mi, tartışılır.
+> Dört bin yıllık soru: Öleceğimizi bilerek nasıl yaşamalı?
+? Gılgamış'ın gençlik otunu kim çalar? | Bir yılan | Enkidu | Utnapiştim | Bir kartal | Yılanın deri değiştirip gençleşmesi böyle açıklanır.
+? Gılgamış'ı ölümsüzlük arayışına iten nedir? | Dostu Enkidu'nun ölümü | Tahtını yitirmesi | Bir kehanet | Truva Savaşı | Arkadaşının ölümü ona kendi sonunu gösterir.
+? Gılgamış hangi kentin kralıydı? | Uruk | Babil | Ur | Ninova | Tabletlerin önemli kısmı ise Ninova'daki Asurbanipal kütüphanesinde bulundu.
+@4 Doğu düşüncesi: Tao, Konfüçyüs, Zen
+Konfüçyüs (MÖ 551-479) toplumun düzenini saygı, eğitim ve doğru ilişkilerde aradı; "Sana yapılmasını istemediğini başkasına yapma" sözü onundur. Laozi'ye atfedilen Tao Te Ching ise zorlamadan eylemeyi, wu wei'yi öğütler: Su yumuşaktır ama taşı aşındırır. Yin ve yang savaşan değil, birbirini tamamlayan karşıtlardır. Zen, Budizmin Çin'de Tao'yla karşılaşıp Japonya'da gelişen koludur; öğretiyi sözden çok meditasyon ve koan denen çözümsüz sorularla aktarır: "Tek elin sesi nedir?"
+> Konfüçyüs düzeni kurar, Tao akışa uyar, Zen soruyu susturur.
+? Wu wei ne anlama gelir? | Zorlamadan eylemek | Hiçbir şey bilmemek | Atalara saygı | Savaş sanatı | Akıntıya karşı değil, akıntıyla yüzmek gibidir.
+? Zen geleneğindeki "koan" nedir? | Mantıkla çözülemeyen soru | Çay töreni | Tapınak kapısı | Dua boncuğu | Amaç alışılmış düşünceyi durdurmaktır.
+? Tao Te Ching geleneksel olarak kime atfedilir? | Laozi | Konfüçyüs | Sun Tzu | Mensiyüs | Sun Tzu Savaş Sanatı'nın yazarı kabul edilir.
+@5 Mitler ne işe yarar?
+Joseph Campbell 1949'da dünya anlatılarında ortak bir kalıp gördü: Kahraman çağrılır, sınanır, dönüşür, geri döner. George Lucas Yıldız Savaşları'nda bundan yararlandı. Eleştirmenler bu "monomit"in farkları silip erkek kahramanı merkeze aldığını söyler. Claude Lévi-Strauss mitlerde çiğ-pişmiş, doğa-kültür gibi karşıtlıkların uzlaştırıldığını savundu. Mircea Eliade kutsal ile dindışı zamanı ayırdı: Ritüel, başlangıç anını yeniden yaşatır. James Frazer'ın Altın Dal'ı ise karşılaştırmalı yöntemin öncüsüydü, ama kaynaklarını bağlamından kopardığı için eleştirilir.
+> Campbell kalıp, Lévi-Strauss karşıtlık, Eliade kutsal zaman gördü.
+? "Monomit" kavramı neyi anlatır? | Ortak kahraman yolculuğu kalıbını | Tek tanrı inancını | İlk yazılı miti | Tek kişilik oyunu | Terimi Campbell, James Joyce'tan almıştı.
+? Mitleri karşıtlıkların uzlaştırılması olarak çözümleyen antropolog kimdir? | Claude Lévi-Strauss | Bronislaw Malinowski | Margaret Mead | Franz Boas | Yapısalcı antropolojinin kurucusudur.
+? Eliade'a göre ritüel ne yapar? | Kutsal başlangıç anını yeniden yaşatır | Vergi toplar | Tarihi kaydeder | Yasaları değiştirir | Kitabı Kutsal ve Dindışı'dır.
+@5 Din sosyolojisi: Weber, Durkheim, Marx
+Émile Durkheim'a göre din, topluluğu bir arada tutan ortak ritüellerdir; toplum kutsalda bir bakıma kendine tapar. Karl Marx dini "halkın afyonu" diye nitelerken onu aynı cümlelerde "ezilenlerin iç çekişi" saydı: hem acının ifadesi hem uyuşturucusu. Max Weber, Kalvinist çalışma ahlakının ve kazancı harcamayıp yatırmanın kapitalizmin ruhunu beslediğini savundu; modernliği "dünyanın büyüsünün bozulması" diye tanımladı. Sekülerleşme kuramı dinin modernleşmeyle geri çekileceğini öngörmüştü, ama dünyanın büyük bölümünde din canlılığını koruyor.
+> Durkheim bağ, Marx avuntu, Weber çalışma ahlakı gördü.
+? "Dünyanın büyüsünün bozulması" kavramı kiminle anılır? | Max Weber | Émile Durkheim | Karl Marx | Auguste Comte | Akılcılaşmayla gizemin geri çekilmesini anlatır.
+? Weber hangi dini gelenek ile kapitalizm arasında bağ kurdu? | Kalvinizm | Katoliklik | Budizm | Ortodoksluk | Protestan Ahlakı ve Kapitalizmin Ruhu (1905) eserinde.
+? Durkheim'a göre dinin temel işlevi nedir? | Toplumsal dayanışma | Doğayı bilimsel açıklama | Ekonomik kazanç | Siyasi denetim | Ortak ayinler "kolektif coşku" yaratır.
